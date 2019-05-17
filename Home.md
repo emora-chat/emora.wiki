@@ -1,3 +1,3 @@
 # Emora Wiki
 
-* [Git Branching Policy](Git-Branching-Policy)
+* [Git Branching Policies](Git-Branching-Policy)
