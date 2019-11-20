@@ -20,6 +20,7 @@ Uses the provided Amazon API for EviBot that can retrieve answers to supported q
 
 * Opening
 
+Updated opening to handle various cases.
 
 * AIML
 
