@@ -28,7 +28,7 @@ Updated opening to handle various cases.
 * Movies
 
 
-* Emora Preferences
+* Emora Preferences: Give basic conversations about Emora's preference on topics like movies, music, etc; Direct conversations to other components on topics that Emora is capable of; Collect and give information as reference to other components using statistics collected from previous conversations.
 
 
 
