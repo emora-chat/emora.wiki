@@ -1,5 +1,17 @@
 # 11/20/2019
-## Components
+## NLP Pipeline
+* Customized Intent
+
+* Amazon Intent
+
+
+* Coreference
+
+
+* Nounner (Nounphrase detection and NER)
+
+
+## Response Generators
 * Opening
 
 
@@ -14,5 +26,3 @@
 
 * EviBot
 
-
-* Customized Intent
