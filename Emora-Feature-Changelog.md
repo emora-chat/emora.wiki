@@ -26,6 +26,7 @@ Updated opening to handle various cases.
 
 
 * Movies
+
 Engages user in a semi-templatized conversation for several turns. Able to fetch information about recent movies, as well as old, and recommend them based on several features, including genre, actors, director or keywords.
 
 * Emora Preferences: Give basic conversations about Emora's preference on topics like movies, music, etc; Direct conversations to other components on topics that Emora is capable of; Collect and give information as reference to other components using statistics collected from previous conversations.
