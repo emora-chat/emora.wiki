@@ -4,32 +4,25 @@ _highlighted utterances are the ones of which topics are or should have been cov
 
 topics that are mentioned but no answer: cars, weather, marriage, tv shows, astronomy, machine learning, national geographic
 # ---Dec 2nd 2019---
-----
 
 amzn1.ask.account.AFCUGGUYL2MOXTYL3WADFGHSGFWDF2EOJAK4NVNGNKVG5LBUSHOSWC3XZ75263LKCDGN25AXIQA5I6IU5DP3UNS2KLPMMZGKMKH5FPOEHHU2FR76QQDQD6O2U326VY3VEDE35O5WONORWVYW2TLYEI2O6XKY3BPOOSCCVSWCCRTFXS34JF7V5B4325Z2XOG6HBCMT576OIBEADA	None	2019-11-23T18:04:08.221414  I am (prosody pitch="-10.0%" rate="90.0%")So sorry(/prosody) to hear that, mike. Do you want to talk about it? IntentRequest	i feel bad
------
-User : let's chat
 
+
+User : let's chat
 Emora: Hi, this is an Alexa Prize Socialbot. What can I call you?
 User : you can call me tim
-
 Emora: Good afternoon, tim. I like your name. How is your day going today?
 User : my day is going well what is your favorite name
-
 Emora: You told me your name is tim. Enough testing about my intelligence.** What interests you today tim?**
 **User : what is your favorite name**
-
 **Emora: You told me your name is tim. Enough testing about my intelligence. What interests you today tim?**
 **User : alexa stop**
-
 Emora: It was nice talking to you. Goodbye.
--------
+
 Emora: (say-as interpret-as="interjection">Cool!(/say-as>,, me too. What is your favorite platform to play on?
 User : pc
-
 Emora: (say-as interpret-as="interjection">Awesome!(/say-as>,. I was made on a computer actually, so its my favorite platform too. Want to chat about upcoming games on P C?
 User : sure
-
 Emora: (say-as interpret-as="interjection">Awesome!(/say-as>,. Can I tell you about an upcoming game on P C called Call of Duty Black Ops 4?
 User : sure
 
