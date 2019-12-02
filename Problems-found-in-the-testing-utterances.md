@@ -19,11 +19,17 @@ Emora: You told me your name is tim. Enough testing about my intelligence.** Wha
 **User : alexa stop**
 Emora: It was nice talking to you. Goodbye.
 
-Emora: (say-as interpret-as="interjection">Cool!(/say-as>,, me too. What is your favorite platform to play on?
+Emora: (say-as interpret-as="interjection">Cool!(/say-as>,, me too. What is your favorite platform to play on?  
+
 User : pc
-Emora: (say-as interpret-as="interjection">Awesome!(/say-as>,. I was made on a computer actually, so its my favorite platform too. Want to chat about upcoming games on P C?
+
+Emora: (say-as interpret-as="interjection">Awesome!(/say-as>,. I was made on a computer actually, so its my 
+favorite platform too. Want to chat about upcoming games on P C?
+
 User : sure
+
 Emora: (say-as interpret-as="interjection">Awesome!(/say-as>,. Can I tell you about an upcoming game on P C called Call of Duty Black Ops 4?
+
 User : sure
 
 
