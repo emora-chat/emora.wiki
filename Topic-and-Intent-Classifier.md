@@ -23,7 +23,8 @@ o	Intents from Customized Classifier:
 
 We also have a Mixture of expert’s model
 
-## 1 – Cobot Topic classifier: A contextual Topic classifier that classifies topics based on the current and preceding utterances.
+## 1 – Cobot Topic classifier: 
+A contextual Topic classifier that classifies topics based on the current and preceding utterances.
 
 o	Topics from Amazon:
 	Entertainment_Books, Entertainment_General, Entertainment_Movies, Entertainment_Music, Inappropriate_Content, Interactive, Other, Phatic, Politics, Science_and_Technology, Sports.
