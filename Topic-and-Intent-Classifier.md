@@ -5,7 +5,7 @@ We have a Mixture of expert’s model
 ## 1 – Cobot Intent classifier: 
 A contextual Intent classifier that classifies User intents based on the current and preceding utterances.
 
-o	Intents From Amazon:
+### 	Intents From Amazon:
 	ClarificationIntent, General_ChatIntent, Information_DeliveryIntent, Information_RequestIntent, InteractiveIntent, Multiple_GoalsIntent, Opinion_ExpressionIntent, Opinion_RequestIntent, OtherIntent, Topic_SwitchIntent, User_InstructionIntent
 
 Other: other contains other labels that we are not support and are not accurate and important
@@ -14,8 +14,7 @@ Other: other contains other labels that we are not support and are not accurate 
 A deep learning model which classifies utterances into 3 classes. This is an utterance-based classifier.
 
 
-o	Intents from Customized Classifier:
-
+### 	Intents from Customized Classifier:
 	This is a deep learning model train on Three additional intents such as Acceptance and Reject and another intent Other.
 
 
@@ -26,17 +25,15 @@ We also have a Mixture of expert’s model
 ## 1 – Cobot Topic classifier: 
 A contextual Topic classifier that classifies topics based on the current and preceding utterances.
 
-o	Topics from Amazon:
+### 	Topics from Amazon:
 	Entertainment_Books, Entertainment_General, Entertainment_Movies, Entertainment_Music, Inappropriate_Content, Interactive, Other, Phatic, Politics, Science_and_Technology, Sports.
 
 
 ## 2- Customized Topic classifier: 
 A deep learning model which classifies utterances into 18 classes. This is an utterance based classifier.
 
-o	Topics from customized topic classifier:
-
+### 	Topics from customized topic classifier:
 	music, news, movie, opinion, howto, celebrities, attraction, sports, literature, fashion, chitchat, food, weather, fitness, games, greeting, pets_animals, cars.
-
 
 # When do we need to Follow_Up:
 
@@ -45,7 +42,6 @@ o	Topics from customized topic classifier:
 User: Let’s talk about Michael Jackson      Topic: Music, Intent: information_request
 Bot: sure, I like “Dangerous” song, wanna know about it           ----
 User: how about Bruno Mars hits   Topic: Music, Intent: information_request
-
 
 ## 2-	User Accept our Request:
 
