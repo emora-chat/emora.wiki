@@ -58,9 +58,11 @@ We have a contextual topic and intent classifiers, so topic and intent of a same
 To access the Topics and Intents and their associate confidence
 
 final_topic = msg[customizedintent][topic]
+
 final_topic_confidence = msg[customizedintent][topic_prob]
 
 final_intent = msg[customizedintent][intent]
+
 final_intent_prob = msg[customizedintent][intent_prob]
 
 
