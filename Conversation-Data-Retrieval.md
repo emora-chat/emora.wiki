@@ -36,4 +36,7 @@ aws dynamodb scan \
 NOTE: Gets all conversations in table since beginning of competition, not just new ones
 
 ## Python notebook to assess ratings of Emora vs Iris version
+
 [Here](https://github.com/emora-chat/emora/blob/master/conv_summary.ipynb)
+
+Prereqs: must have ratings.csv and statetable.txt already downloaded in the same directory as this file
