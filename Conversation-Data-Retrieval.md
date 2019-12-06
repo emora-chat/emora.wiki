@@ -26,13 +26,13 @@ updated file: every sat
 aws s3 cp s3://alexaprize/720500621654/TopicAnnotations/topic_annotation_2019-11-16.csv ~/Desktop/Logs/topic_annotation_2019-11-16.csv
 
 ## Get Actual Conversations
-
+```
 aws dynamodb scan \
      --table-name StateTable \
      --query "Items[*].[user_id.S,conversation_id.S,creation_date_time.S,a_b_test.S,chosenModule.S,response.S,request_type.S,text.S]" \
      --output text\
      > statetable.txt
-
+```
 NOTE: Gets all conversations in table since beginning of competition, not just new ones
 
 ## Python notebook to assess ratings of Emora vs Iris version
