@@ -6,6 +6,8 @@
     * asks general opinion question on what user said for one turn only
     * then defects to AIML to be selected when no other component understands
 
+`Note: Commit 4a0421ecf9580521de40f7ae0d22c4e22867a945`
+
 # 12/07/2019
 50/50 split between Emora and Iris deployed
 
