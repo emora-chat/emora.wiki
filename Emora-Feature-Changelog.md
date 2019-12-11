@@ -13,7 +13,8 @@
 
 Modules include: 
 * All from 12/04/2019
-* Fallback transitions:
+* No Emora Preferences
+* New Fallback transitions:
     * asks general opinion question on what user said
     * supercedes AIML to be selected when no other component understands
     * after 2 consecutive fallback turns, tries to redirect to another component (only movies at this point)
