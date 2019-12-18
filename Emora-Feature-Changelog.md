@@ -1,3 +1,19 @@
+# 12/18/2019
+
+All traffic sent to Iris still 
+* Setup for better Emora testing by pushing through to Live the consolidation of nounner and evibot, and fall back transitions, implication rules, and holiday FSM (don't affect Iris)
+* Beta version has 
+    * updated Movies/Music for holiday
+    * Pets module added
+    * Holiday FSM added
+
+`Note: LIVE: 1d200bea24ddaef34b3abf5d523db08074f8244f // BETA: a391b4026b910a2e594698c5393a1101ac5e0104`
+
+# 12/12/2019
+
+All traffic sent to Iris, to accommodate Opening bugs that seem to be decreasing Emora score
+
+`Note: 155f9b72b2f10907d1c65b87512b7e1e8f35f8b4`
 
 # 12/08/2019
 50/50 split between Emora and Iris deployed
