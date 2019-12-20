@@ -112,3 +112,13 @@ return
 ## Get Value
 
 Coming soon...
+
+# Updating User Attribute Schema
+* There is a script (emorav2/update_user_attribute_tables.py) which will update existing records in the GlobalUserTable and GlobalUserTableBeta.
+    * Useful for when we want to store new attributes about users, without losing already stored information.
+
+**Usage Instructions:**
+1. Modify update_attributes to contain the new attributes to add.
+    1. Currently works for adding single-level new attribute (i.e. "favorite" already exists and want to add new category to it of "sport"). 
+    2. If we need to add a brand new multi-level nested dictionary, will need to update script (i.e. "own" doesn't exist and want to add category "car")
+2. Also need to update user_attributes_manager global_template to include the newly added attributes too!
