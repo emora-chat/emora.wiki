@@ -1,10 +1,10 @@
-### Overview
+# Overview
 
 There are two DynamoDB tables for housing user attribute information.
 * UserTable(Beta): Stores the attributes identified for each individual user, persistent across turns and conversations
 * GlobalUserTable(Beta): Stores the summary statistics of attributes for users, stratified by name and gender. These statistics are updated in real-time during the conversations.
  
-### Example User Table Record(s)
+## Example User Table Record(s)
 ```
 {
 user_id:
@@ -22,7 +22,7 @@ hobbies: ["cooking"]
 },
 ...
 ```
-### Example Global User Table Record(s) 
+## Example Global User Table Record(s) 
 ```
     names: {
         'james': {
@@ -44,7 +44,9 @@ hobbies: ["cooking"]
     }
 ```
 
-### Usage Instructions
+# Usage Instructions
+
+## Set Value
 
 If your component will be modifying the user attributes, follow the schema below in order to ensure compatibility across components and the DynamoDB tables.
 
@@ -107,4 +109,6 @@ return
       }
 }
 ```
+## Get Value
 
+Coming soon...
