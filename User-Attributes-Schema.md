@@ -1,0 +1,110 @@
+### Overview
+
+There are two DynamoDB tables for housing user attribute information.
+* UserTable(Beta): Stores the attributes identified for each individual user, persistent across turns and conversations
+* GlobalUserTable(Beta): Stores the summary statistics of attributes for users, stratified by name and gender. These statistics are updated in real-time during the conversations.
+ 
+### Example User Table Record(s)
+```
+{
+user_id:
+name: "james"
+gender: "male"
+favorites: { "books": "harry_potter" }
+hobbies: ["video_games", "reading"]
+},
+{
+user_id:
+name: "sally"
+gender: "female"
+favorites: { "food": "cookies", "movies": "alice_in_wonderland" }
+hobbies: ["cooking"]
+},
+...
+```
+### Example Global User Table Record(s) 
+```
+    names: {
+        'james': {
+            'count': 0,
+            'hobbies': {'basketball': 3, 'cooking': 1},    # count of each hobby
+            ...
+        },
+        ...
+    }
+    genders: {
+        'male': {
+            'count': 0,
+            'hobbies': {'basketball': 12, 'cooking': 4},    # count of each hobby
+            ...
+        },
+        'female': {
+            ...
+        }
+    }
+```
+
+### Usage Instructions
+
+If your component will be modifying the user attributes, follow the schema below in order to ensure compatibility across components and the DynamoDB tables.
+
+If you would like to add another attribute to the schema, open an issue on Github and assign it to sfillwo. The schema will be appropriately updated so that the new attribute will get accurately saved to DynamoDB.
+
+Attribute names and attribute values should be all lowercase and cannot contain white space, instead use an underscore (_).
+
+The current User Attributes schema is:
+```
+{
+"favorite": {
+        "movie": list,
+        "movie_genre": list,
+        "actor": list,
+        "actress": list,
+        "book": list,
+        "book_genre": list,
+        "author": list,
+        "tv_show": list,
+        "food": list,
+        "song": list,
+        "music_genre": list,
+        "artist": list,
+        "animal": list,
+        "pet": list,
+        "city": list
+    },
+    "hobby": list,
+    "like": list,
+    "dislike": list,
+    "name": str,
+    "gender": str
+}
+```
+
+### Examples
+
+```
+{"name": "jane"}
+
+{"favorite": {"food": "pasta", "tv_show": "big_bang_theory"} }
+
+{ "hobby": ["cooking"]}
+```
+
+### Example of Response Generator Return Value
+
+```
+return 
+{
+   "response": "<response>",
+   "user_attributes":
+      {
+         "<user_attributes_key>": "<user_attributes_value>"
+      },
+   "context_manager":
+      {
+         "favorite": {"food": "pasta", "tv_show": "big_bang_theory"},
+         "gender": "female"
+      }
+}
+```
+
