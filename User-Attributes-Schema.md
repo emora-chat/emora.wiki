@@ -114,6 +114,9 @@ return
 Coming soon...
 
 # Updating User Attribute Schema
+### Handled by a single person, don't run this script. 
+### INFORMATION PURPOSES ONLY
+
 * There is a script (emorav2/update_user_attribute_tables.py) which will update existing records in the GlobalUserTable and GlobalUserTableBeta.
     * Useful for when we want to store new attributes about users, without losing already stored information.
 
