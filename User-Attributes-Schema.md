@@ -10,15 +10,15 @@ There are two DynamoDB tables for housing user attribute information.
 user_id:
 name: "james"
 gender: "male"
-favorites: { "books": "harry_potter" }
-hobbies: ["video_games", "reading"]
+favorite: { "book": ["harry_potter"] }
+hobby: ["video_games", "reading"]
 },
 {
 user_id:
 name: "sally"
 gender: "female"
-favorites: { "food": "cookies", "movies": "alice_in_wonderland" }
-hobbies: ["cooking"]
+favorite: { "food": ["cookies"], "movie": ["alice_in_wonderland"] }
+hobby: ["cooking"]
 },
 ...
 ```
@@ -27,7 +27,7 @@ hobbies: ["cooking"]
     names: {
         'james': {
             'count': 0,
-            'hobbies': {'basketball': 3, 'cooking': 1},    # count of each hobby
+            'hobby': {'basketball': 3, 'cooking': 1},    # count of each hobby
             ...
         },
         ...
@@ -35,7 +35,7 @@ hobbies: ["cooking"]
     genders: {
         'male': {
             'count': 0,
-            'hobbies': {'basketball': 12, 'cooking': 4},    # count of each hobby
+            'hobby': {'basketball': 12, 'cooking': 4},    # count of each hobby
             ...
         },
         'female': {
