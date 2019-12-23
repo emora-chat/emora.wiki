@@ -87,7 +87,7 @@ The current User Attributes schema is:
 ```
 {"name": "jane"}
 
-{"favorite": {"food": "pasta", "tv_show": "big_bang_theory"} }
+{"favorite": {"food": ["pasta"], "tv_show": ["big_bang_theory"]} }
 
 { "hobby": ["cooking"]}
 ```
@@ -100,12 +100,12 @@ return
    "response": "<response>",
    "user_attributes":
       {
-         "<user_attributes_key>": "<user_attributes_value>"
+         "favorite": {"food": ["pasta"], "tv_show": ["big_bang_theory"]},
+         "gender": "female"
       },
    "context_manager":
       {
-         "favorite": {"food": "pasta", "tv_show": "big_bang_theory"},
-         "gender": "female"
+         ...
       }
 }
 ```
