@@ -1,3 +1,10 @@
+# 12/24/2019
+* 70/30 split between Iris and Emora
+* Emora has 12/18's updates and
+    * updated Opening with bug fixes
+
+`Note: 1bc41b2fbeba60bc610edf96f8ad904e30260dc1`
+
 # 12/18/2019
 
 All traffic sent to Iris still 
