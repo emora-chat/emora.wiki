@@ -1,3 +1,8 @@
+# 12/25/2019
+* 100 ratio to Iris
+
+`Note: 1bc41b2fbeba60bc610edf96f8ad904e30260dc1`
+
 # 12/24/2019
 * 70/30 split between Iris and Emora
 * Emora has 12/18's updates and
