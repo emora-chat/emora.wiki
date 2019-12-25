@@ -1,7 +1,7 @@
 # 12/25/2019
 * 100 ratio to Iris
 
-`Note: 1bc41b2fbeba60bc610edf96f8ad904e30260dc1`
+`Note: 6b61d10b1f119d4a9f3672f69425753a78932500`
 
 # 12/24/2019
 * 70/30 split between Iris and Emora
