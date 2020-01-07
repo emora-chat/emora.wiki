@@ -24,23 +24,25 @@ hobby: ["cooking"]
 ```
 ## Example Global User Table Record(s) 
 ```
-    names: {
-        'james': {
-            'num_count': 4,
-            'hobby': {'basketball': 3, 'cooking': 1},    # count of each hobby
-            ...
-        },
+    {
+       'stratifier': 'name',
+       'stratifier_value': 'james',
+        'num_count': 4,
+        'hobby': {'basketball': 3, 'cooking': 1},    # count of each hobby
         ...
-    }
-    genders: {
-        'male': {
-            'num_count': 16,
-            'hobby': {'basketball': 12, 'cooking': 4},    # count of each hobby
-            ...
-        },
-        'female': {
-            ...
-        }
+    },
+    {
+        'stratifier': 'gender',
+        'stratifier_value': 'male',
+        'num_count': 16,
+        'hobby': {'basketball': 12, 'cooking': 4},    # count of each hobby
+        ...
+    },
+    {
+        'stratifier': 'gender',
+        'stratifier_value': 'female',
+        'num_count': 10,
+        ...
     }
 ```
 
