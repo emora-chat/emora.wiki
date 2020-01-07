@@ -26,7 +26,7 @@ hobby: ["cooking"]
 ```
     names: {
         'james': {
-            'count': 0,
+            'num_count': 4,
             'hobby': {'basketball': 3, 'cooking': 1},    # count of each hobby
             ...
         },
@@ -34,7 +34,7 @@ hobby: ["cooking"]
     }
     genders: {
         'male': {
-            'count': 0,
+            'num_count': 16,
             'hobby': {'basketball': 12, 'cooking': 4},    # count of each hobby
             ...
         },
@@ -57,7 +57,7 @@ Attribute names and attribute values should be all lowercase and cannot contain 
 The current User Attributes schema is:
 ```
 {
-"favorite": {
+    "favorite": {
         "movie": list,
         "movie_genre": list,
         "actor": list,
