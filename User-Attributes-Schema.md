@@ -25,8 +25,8 @@ hobby: ["cooking"]
 ## Example Global User Table Record(s) 
 ```
     {
-       'stratifier': 'name',
-       'stratifier_value': 'james',
+        'stratifier': 'name',
+        'stratifier_value': 'james',
         'num_count': 4,
         'hobby': {'basketball': 3, 'cooking': 1},    # count of each hobby
         ...
