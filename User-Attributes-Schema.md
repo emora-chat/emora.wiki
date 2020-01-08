@@ -4,25 +4,25 @@ There are two DynamoDB tables for housing user attribute information.
 * UserTable(Beta): Stores the attributes identified for each individual user, persistent across turns and conversations
 * GlobalUserTable(Beta): Stores the summary statistics of attributes for users, stratified by name and gender. These statistics are updated in real-time during the conversations.
  
-## Example User Table Record(s)
+### Example User Table Record(s)
 ```
-{
-user_id:
-name: "james"
-gender: "male"
-favorite: { "book": ["harry_potter"] }
-hobby: ["video_games", "reading"]
-},
-{
-user_id:
-name: "sally"
-gender: "female"
-favorite: { "food": ["cookies"], "movie": ["alice_in_wonderland"] }
-hobby: ["cooking"]
-},
-...
+    {
+        user_id:
+        name: "james"
+        gender: "male"
+        favorite: { "book": ["harry_potter"] }
+        hobby: ["video_games", "reading"]
+    },
+    {
+        user_id:
+        name: "sally"
+        gender: "female"
+        favorite: { "food": ["cookies"], "movie": ["alice_in_wonderland"] }
+        hobby: ["cooking"]
+    },
+    ...
 ```
-## Example Global User Table Record(s) 
+### Example Global User Table Record(s) 
 ```
     {
         'stratifier': 'name',
@@ -46,9 +46,7 @@ hobby: ["cooking"]
     }
 ```
 
-# Usage Instructions
-
-## Set Value
+# Save a User Attribute
 
 If your component will be modifying the user attributes, follow the schema below in order to ensure compatibility across components and the DynamoDB tables.
 
@@ -111,13 +109,31 @@ return
       }
 }
 ```
-## Get Value
+# Retrieve a Global User Attribute
 
-Coming soon...
+There is an API to access the GlobalUserTable and its stored information. 
 
-# Updating User Attribute Schema
-### Handled by a single person, don't run this script. 
+To use it in a remote module:
+
+1. Copy the GlobalUserTableAccessor.py file in emorav2/API into your app/ directory
+2. Add ```global_user_table_name``` to ```context_manager_keys``` field of your configuration in emora.py
+3. Add ```from GlobalUserTableAccessor import GlobalUserTableAccessor``` to your remote module python script
+4. Retrieve a global user attribute by using the format:
+   
+    ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'], {"stratifier": <fill_in>, "stratifier_value": <fill_in>})```
+
+   Example: ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'], {"stratifier":"name", "stratifier_value": "jane"})``` returns ``` <fill> ```
+
+
+***
+
 ### INFORMATION PURPOSES ONLY
+
+***
+
+### Updating User Attribute Schema
+**Handled by a single person, don't run this script**
+
 
 * There is a script (emorav2/update_user_attribute_tables.py) which will update existing records in the GlobalUserTable and GlobalUserTableBeta.
     * Useful for when we want to store new attributes about users, without losing already stored information.
