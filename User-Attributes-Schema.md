@@ -113,6 +113,8 @@ return
 
 There is an API to access the GlobalUserTable and its stored information. 
 
+Currently, you can retrieve global information based on user names and user genders (e.g. stratifiers: name, gender)
+
 To use it in a remote module (assuming history turns is set to 1 in emora.py configuration):
 
 1. Copy the GlobalUserTableAccessor.py file in emorav2/API into your app/ directory
@@ -121,9 +123,13 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
 4. Add ```from GlobalUserTableAccessor import GlobalUserTableAccessor``` to your remote module python script
 5. Retrieve a global user attribute by using the following format. If no item is found matching your request specifications, ```None``` is returned:
    
-    ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier": <fill_in>, "stratifier_value": <fill_in>})```
+    ```
+    global_user_table = msg['global_user_table_name'][0]
+    request_specifications = {"stratifier": <fill_in>, "stratifier_value": <fill_in>}
+    GlobalUserTableAccessor.get_item(global_user_table, request_specifications)
+    ```
 
-   **Example:**
+   **Detailed Example:**
      
     ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier":"name", "stratifier_value": "jane"})``` 
 
@@ -160,6 +166,11 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
     }
 }
 ```
+
+   **More Examples:**
+    
+    GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier":"name", "stratifier_value": "david"})
+    GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier":"gender", "stratifier_value": "male"}) 
 
 ***
 
