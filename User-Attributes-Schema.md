@@ -119,7 +119,7 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
 2. Add ```boto3``` and ```botocore``` to the ```requirements.txt``` file in your app/ directory
 3. Add ```global_user_table_name``` to ```context_manager_keys``` field of your configuration in ```emora.py```
 4. Add ```from GlobalUserTableAccessor import GlobalUserTableAccessor``` to your remote module python script
-5. Retrieve a global user attribute by using the format:
+5. Retrieve a global user attribute by using the following format. If no item is found matching your request specifications, ```None``` is returned:
    
     ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier": <fill_in>, "stratifier_value": <fill_in>})```
 
