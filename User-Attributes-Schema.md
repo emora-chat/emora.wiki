@@ -131,7 +131,10 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
 
    **Detailed Example:**
      
-    ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier":"name", "stratifier_value": "jane"})``` 
+    ```
+    request_specifications = {"stratifier":"name", "stratifier_value": "jane"} 
+    GlobalUserTableAccessor.get_item(global_user_table, request_specifications)
+    ``` 
 
     returns all global attribute information associated with the name jane:
 
@@ -169,8 +172,11 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
 
    **More Examples:**
     
-    GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier":"name", "stratifier_value": "david"})
-    GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier":"gender", "stratifier_value": "male"}) 
+    request_specifications = {"stratifier":"name", "stratifier_value": "david"} 
+    GlobalUserTableAccessor.get_item(global_user_table, request_specifications)
+
+    request_specifications = {"stratifier":"gender", "stratifier_value": "male"} 
+    GlobalUserTableAccessor.get_item(global_user_table, request_specifications)
 
 ***
 
