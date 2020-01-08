@@ -113,21 +113,57 @@ return
 
 There is an API to access the GlobalUserTable and its stored information. 
 
-To use it in a remote module:
+To use it in a remote module (assuming history turns is set to 1 in emora.py configuration):
 
 1. Copy the GlobalUserTableAccessor.py file in emorav2/API into your app/ directory
-2. Add ```global_user_table_name``` to ```context_manager_keys``` field of your configuration in emora.py
-3. Add ```from GlobalUserTableAccessor import GlobalUserTableAccessor``` to your remote module python script
-4. Retrieve a global user attribute by using the format:
+2. Add ```boto3``` and ```botocore``` to the ```requirements.txt``` file in your app/ directory
+3. Add ```global_user_table_name``` to ```context_manager_keys``` field of your configuration in ```emora.py```
+4. Add ```from GlobalUserTableAccessor import GlobalUserTableAccessor``` to your remote module python script
+5. Retrieve a global user attribute by using the format:
    
-    ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'], {"stratifier": <fill_in>, "stratifier_value": <fill_in>})```
+    ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier": <fill_in>, "stratifier_value": <fill_in>})```
 
-   Example: ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'], {"stratifier":"name", "stratifier_value": "jane"})``` returns ``` <fill> ```
+   **Example:**
+     
+    ```GlobalUserTableAccessor.get_item(msg['global_user_table_name'][0], {"stratifier":"name", "stratifier_value": "jane"})``` 
 
+    returns all global attribute information associated with the name jane:
+
+```
+{
+    'dislike': {}, 
+    'num_count': 1, 
+    'occupation': {}, 
+    'hobby': {'cooking': 1, 'pottery': 1}, 
+    'stratifier_value': 'jane', 
+    'stratifier': 'name', 
+    'like': {}, 
+    'favorite': 
+    {
+        'actor': {}, 
+        'actress': {}, 
+        'animal': {}, 
+        'artist': {}, 
+        'author': {}, 
+        'basketball_player': {}, 
+        'book': {}, 
+        'book_genre': {}, 
+        'city': {}, 
+        'food': {}, 
+        'movie': {'star_wars': 1}, 
+        'movie_genre': {}, 
+        'music_genre': {}, 
+        'pet': {}, 
+        'song': {}, 
+        'sport': {}, 
+        'tv_show': {}
+    }
+}
+```
 
 ***
 
-### INFORMATION PURPOSES ONLY
+### INFORMATIONAL PURPOSES ONLY
 
 ***
 
@@ -142,4 +178,4 @@ To use it in a remote module:
 1. Modify update_attributes to contain the new attributes to add.
     1. Currently works for adding single-level new attribute (i.e. "favorite" already exists and want to add new category to it of "sport"). 
     2. If we need to add a brand new multi-level nested dictionary, will need to update script (i.e. "own" doesn't exist and want to add category "car")
-2. Also need to update user_attributes_manager global_template to include the newly added attributes too!
+2. Also need to update ```user_attributes_manager.py```'s variable ```global_template``` to include the newly added attributes too!
