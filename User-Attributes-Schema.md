@@ -8,14 +8,14 @@ There are two DynamoDB tables for housing user attribute information.
 ```
     {
         user_id:
-        name: "james"
+        username: "james"
         gender: "male"
         favorite: { "book": ["harry_potter"] }
         hobby: ["video_games", "reading"]
     },
     {
         user_id:
-        name: "sally"
+        username: "sally"
         gender: "female"
         favorite: { "food": ["cookies"], "movie": ["alice_in_wonderland"] }
         hobby: ["cooking"]
@@ -25,7 +25,7 @@ There are two DynamoDB tables for housing user attribute information.
 ### Example Global User Table Record(s) 
 ```
     {
-        'stratifier': 'name',
+        'stratifier': 'username',
         'stratifier_value': 'james',
         'num_count': 4,
         'hobby': {'basketball': 3, 'cooking': 1},    # count of each hobby
@@ -77,7 +77,7 @@ The current User Attributes schema is:
     "hobby": list,
     "like": list,
     "dislike": list,
-    "name": str,
+    "username": str,
     "gender": str
 }
 ```
@@ -85,7 +85,7 @@ The current User Attributes schema is:
 ### Examples
 
 ```
-{"name": "jane"}
+{"username": "jane"}
 
 {"favorite": {"food": ["pasta"], "tv_show": ["big_bang_theory"]} }
 
@@ -113,7 +113,7 @@ return
 
 There is an API to access the GlobalUserTable and its stored information. 
 
-Currently, you can retrieve global information based on user names and user genders (e.g. stratifiers: name, gender)
+Currently, you can retrieve global information based on usernames and genders (e.g. stratifiers: username, gender)
 
 To use it in a remote module (assuming history turns is set to 1 in emora.py configuration):
 
@@ -132,11 +132,11 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
    **Detailed Example:**
      
     ```
-    request_specifications = {"stratifier":"name", "stratifier_value": "jane"} 
+    request_specifications = {"stratifier":"username", "stratifier_value": "jane"} 
     GlobalUserTableAccessor.get_item(global_user_table, request_specifications)
     ``` 
 
-    returns all global attribute information associated with the name jane:
+    returns all global attribute information associated with the username jane:
 
 ```
 {
@@ -145,7 +145,7 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
     'occupation': {}, 
     'hobby': {'cooking': 1, 'pottery': 1}, 
     'stratifier_value': 'jane', 
-    'stratifier': 'name', 
+    'stratifier': 'username', 
     'like': {}, 
     'favorite': 
     {
@@ -172,7 +172,7 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
 
    **More Examples:**
     
-    request_specifications = {"stratifier":"name", "stratifier_value": "david"} 
+    request_specifications = {"stratifier":"username", "stratifier_value": "david"} 
     GlobalUserTableAccessor.get_item(global_user_table, request_specifications)
 
     request_specifications = {"stratifier":"gender", "stratifier_value": "male"} 
