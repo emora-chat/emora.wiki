@@ -106,9 +106,28 @@ return
    "context_manager":
       {
          ...
-      }
+      },
+   "score": <float value between 0 and 1>
 }
 ```
+
+# Retrieve a User Attribute
+
+When following the instructions [here](https://docs.google.com/document/d/1xQu2Hfs6YaWmSmc6TXL5teSnQglWz1lbmna8xSqMbbg/edit#heading=h.4ps29a4kgqwx) to add a new module, you can send user attributes for the current user to a remote module by specifying the input_user_attribute_keys. They will be available as part of the `msg` dictionary sent to the remote module. An example is shown below: 
+
+```
+<name_of_module_in_uppercase> = {
+    'name': "<name_of_module>",
+    'class': "<name_of_class>",
+    'url': ServiceURLLoader.get_url_for_module("<name_of_module>"),
+    'context_manager_keys': ['text', 'response'],
+    'input_user_attribute_keys': ['username'],
+    'history_turns': 1
+}
+
+
+```
+
 # Retrieve a Global User Attribute
 
 There is an API to access the GlobalUserTable and its stored information. 
