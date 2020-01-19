@@ -1,3 +1,18 @@
+# 1/19/2020
+* 50/50 split between Emora and Iris
+* Emora has:
+    * Movies
+    * Sports
+    * Pets
+    * Opening (state machine version)
+    * Fallback Transitions
+    * Evi
+* The following in-development components are not Live:
+    * Music (slows down the entire system)
+    * News (gets stuck in loop on "would you like to hear trending news" when you say yes, disruptive)
+
+`Note: f042220f3a31f5fd677d2ffecaa7b75d7977b767`
+
 # 12/25/2019
 * 100 ratio to Iris
 
