@@ -165,32 +165,34 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
 
 ```
 {
-    'dislike': {}, 
-    'num_count': 1, 
-    'occupation': {}, 
-    'hobby': {'cooking': 1, 'pottery': 1}, 
-    'stratifier_value': 'jane', 
-    'stratifier': 'username', 
-    'like': {}, 
-    'favorite': 
-    {
-        'actor': {}, 
-        'actress': {}, 
-        'animal': {}, 
-        'artist': {}, 
-        'author': {}, 
-        'basketball_player': {}, 
-        'book': {}, 
-        'book_genre': {}, 
-        'city': {}, 
-        'food': {}, 
-        'movie': {'star_wars': 1}, 
-        'movie_genre': {}, 
-        'music_genre': {}, 
-        'pet': {}, 
-        'song': {}, 
-        'sport': {}, 
-        'tv_show': {}
+    'stratifier': 'username',
+    'stratifier_value': 'jane',  
+    'data': {
+        'dislike': {}, 
+        'num_count': 1, 
+        'occupation': {}, 
+        'hobby': {'cooking': 1, 'pottery': 1},
+        'like': {}, 
+        'favorite': 
+        {
+            'actor': {}, 
+            'actress': {}, 
+            'animal': {}, 
+            'artist': {}, 
+            'author': {}, 
+            'basketball_player': {}, 
+            'book': {}, 
+            'book_genre': {}, 
+            'city': {}, 
+            'food': {}, 
+            'movie': {'star_wars': 1}, 
+            'movie_genre': {}, 
+            'music_genre': {}, 
+            'pet': {}, 
+            'song': {}, 
+            'sport': {}, 
+            'tv_show': {}
+        } 
     }
 }
 ```
