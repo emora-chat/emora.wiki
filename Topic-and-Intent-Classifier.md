@@ -39,9 +39,9 @@ A deep learning model that classifies utterances into 18 classes. This is an utt
 
 ## 1-	Current Topic is the same as the previous topic
 
-User: Let’s talk about Michael Jackson      Topic: Music, Intent: information_request
-Bot: sure, I like “Dangerous” song, wanna know about it           ----
-User: how about Bruno Mars hits   Topic: Music, Intent: information_request
+User: Let’s talk about Michael Jackson      Topic: Music, Intent: information_request<br />
+Bot: sure, I like “Dangerous” song, wanna know about it           ----<br />
+User: how about Bruno Mars hits   Topic: Music, Intent: information_request<br />
 
 ## 2-	User Accept our Request:
 
