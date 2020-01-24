@@ -8,10 +8,10 @@ A contextual Intent classifier that classifies User intents based on the current
 ### 	Intents From Amazon:
 	ClarificationIntent, General_ChatIntent, Information_DeliveryIntent, Information_RequestIntent, InteractiveIntent, Multiple_GoalsIntent, Opinion_ExpressionIntent, Opinion_RequestIntent, OtherIntent, Topic_SwitchIntent, User_InstructionIntent
 
-Other: other contains other labels that we are not support and are not accurate and important
+Other: other contains other labels that we do not support and are not accurate and important
 
 ## 2- Customized intent classifier: 
-A deep learning model which classifies utterances into 3 classes. This is an utterance-based classifier.
+A deep learning model that classifies utterances into 3 classes. This is an utterance-based classifier.
 
 
 ### 	Intents from Customized Classifier:
@@ -30,14 +30,14 @@ A contextual Topic classifier that classifies topics based on the current and pr
 
 
 ## 2- Customized Topic classifier: 
-A deep learning model which classifies utterances into 18 classes. This is an utterance based classifier.
+A deep learning model that classifies utterances into 18 classes. This is an utterance based classifier.
 
 ### 	Topics from customized topic classifier:
 	music, news, movie, opinion, howto, celebrities, attraction, sports, literature, fashion, chitchat, food, weather, fitness, games, greeting, pets_animals, cars.
 
 # When do we need to Follow_Up:
 
-## 1-	Current Topic is the same as previous topic
+## 1-	Current Topic is the same as the previous topic
 
 User: Let’s talk about Michael Jackson      Topic: Music, Intent: information_request
 Bot: sure, I like “Dangerous” song, wanna know about it           ----
@@ -52,7 +52,7 @@ User: yes, sure   Topic: Other or Music, Intent: Acceptance
 
 # CAVEAT: 
 
-We have a contextual topic and intent classifiers, so topic and intent of a same utterance might be different in different situations based on the previous utterances.
+We have a contextual topic and intent classifiers, so the topic and intent of the same utterance might be different in different situations based on the previous utterances.
 
 
 To access the Topics and Intents and their associate confidence
