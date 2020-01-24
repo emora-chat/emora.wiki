@@ -44,11 +44,11 @@ Bot: sure, I like “Dangerous” song, wanna know about it           ----
 User: how about Bruno Mars hits   Topic: Music, Intent: information_request
 
 ## 2-	User Accept our Request:
-```sample
-User: Let’s talk about Michael Jackson      Topic: Music, Intent: information_request
-Bot: sure, I like “Dangerous” song, wanna know about it        ----
-User: yes, sure   Topic: Other or Music, Intent: Acceptance
-```sample
+
+User: Let’s talk about Michael Jackson      Topic: Music, Intent: information_request <br />
+Bot: sure, I like “Dangerous” song, wanna know about it        ---- <br />
+User: yes, sure   Topic: Other or Music, Intent: Acceptance <br />
+
 
 # CAVEAT: 
 
