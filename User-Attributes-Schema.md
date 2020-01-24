@@ -27,22 +27,28 @@ There are two DynamoDB tables for housing user attribute information.
     {
         'stratifier': 'username',
         'stratifier_value': 'james',
-        'num_count': 4,
-        'hobby': {'basketball': 3, 'cooking': 1},    # count of each hobby
-        ...
+        'data': {
+            'countnum': 4,
+            'hobby': {'basketball': 3, 'cooking': 1},    # count of each hobby
+            ...
+        }
     },
     {
         'stratifier': 'gender',
         'stratifier_value': 'male',
-        'num_count': 16,
-        'hobby': {'basketball': 12, 'cooking': 4},    # count of each hobby
-        ...
+        'data': {
+            'countnum': 16,
+            'hobby': {'basketball': 12, 'cooking': 4},    # count of each hobby
+            ...
+        }
     },
     {
         'stratifier': 'gender',
         'stratifier_value': 'female',
-        'num_count': 10,
-        ...
+        'data': {
+            'countnum': 10,
+            ...
+        }
     }
 ```
 
@@ -50,7 +56,7 @@ There are two DynamoDB tables for housing user attribute information.
 
 If your component will be modifying the user attributes, follow the schema below in order to ensure compatibility across components and the DynamoDB tables.
 
-If you would like to add another attribute to the schema, open an issue on Github and assign it to sfillwo. The schema will be appropriately updated so that the new attribute will get accurately saved to DynamoDB.
+**If you would like to add another attribute to the schema, update the page here so that everyone knows what the format is.**
 
 Attribute names and attribute values should be all lowercase and cannot contain white space, instead use an underscore (_).
 
@@ -132,7 +138,7 @@ When following the instructions [here](https://docs.google.com/document/d/1xQu2H
 
 There is an API to access the GlobalUserTable and its stored information. 
 
-Currently, you can retrieve global information based on usernames and genders (e.g. stratifiers: username, gender)
+Currently, you can retrieve global information based on usernames and genders (e.g. stratifiers: 'username', 'gender').
 
 To use it in a remote module (assuming history turns is set to 1 in emora.py configuration):
 
@@ -197,21 +203,3 @@ To use it in a remote module (assuming history turns is set to 1 in emora.py con
     request_specifications = {"stratifier":"gender", "stratifier_value": "male"} 
     GlobalUserTableAccessor.get_item(global_user_table, request_specifications)
 
-***
-
-### INFORMATIONAL PURPOSES ONLY
-
-***
-
-### Updating User Attribute Schema
-**Handled by a single person, don't run this script**
-
-
-* There is a script (emorav2/update_user_attribute_tables.py) which will update existing records in the GlobalUserTable and GlobalUserTableBeta.
-    * Useful for when we want to store new attributes about users, without losing already stored information.
-
-**Usage Instructions:**
-1. Modify update_attributes to contain the new attributes to add.
-    1. Currently works for adding single-level new attribute (i.e. "favorite" already exists and want to add new category to it of "sport"). 
-    2. If we need to add a brand new multi-level nested dictionary, will need to update script (i.e. "own" doesn't exist and want to add category "car")
-2. Also need to update ```user_attributes_manager.py```'s variable ```global_template``` to include the newly added attributes too!
