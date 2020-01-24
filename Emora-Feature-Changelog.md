@@ -1,3 +1,24 @@
+# 1/24/2020
+* v1.1
+* 100% to Emora
+* Changes:
+    * Movies (fixed bug with keywords conditional)
+    * SessionEndedRequest routes immediately to providing response, instead of running through entire system
+
+`Note: e4ff20ee7ca326b9ca5344c7c9cb7abbcf194962`
+
+# 1/23/2020
+* v1.0
+* Reactivation after failure causing downtime
+* 100% to Emora
+* Changes:
+    * Sentiment model (in amazonnlp remote module) changed from AllenNlp to NLTK Vader
+    * Added Music
+    * Removed Pets
+    * Updated suggested topics at termination of other topics (sports, opening)
+
+`Note: 5bd8f1b4a9978be8422a3545bc76510b6d025d5e `
+
 # 1/19/2020
 * 50/50 split between Emora and Iris
 * Emora has:
