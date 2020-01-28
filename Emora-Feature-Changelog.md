@@ -1,3 +1,13 @@
+# 1/28/2020
+* v1.2
+* 100% to Emora
+* Changes:
+    * Sports (new dialogues, and fixed bug with favnbaplayer)
+    * RankingStrategy uses topic classifier to upweight identified topic module
+    * Added DynamoDB latency logging
+
+`Note: <todo - get>`
+
 # 1/24/2020
 * v1.1
 * 100% to Emora
