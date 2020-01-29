@@ -1,3 +1,13 @@
+# 1/29/2020
+* v1.3
+* 100% to Emora
+* Changes:
+    * Patched DynamoDB latency
+    * Added consideration of topic classifier `stop` label when ending the current conversation
+
+`Note: <todo - get>`
+
+
 # 1/28/2020
 * v1.2
 * 100% to Emora
