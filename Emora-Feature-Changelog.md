@@ -1,11 +1,25 @@
+# Coming soon
+* v1.4
+* 100% to Emora
+* Changes:
+    * Exhandler added
+    * Improved customized intent
+    * STDM for stop edge cases added
+    * Opening transformed to new STDM format
+    * Hobby added
+    * Family added
+
+`Note: <todo - get>`
+
 # 1/29/2020
 * v1.3
 * 100% to Emora
 * Changes:
     * Patched DynamoDB latency
     * Added consideration of topic classifier `stop` label when ending the current conversation
+    * Sports update (e.g. kobe bryant event, etc.)
 
-`Note: <todo - get>`
+`Note: 0f40fe5121be1580b13258bb13f31195563e4e34`
 
 
 # 1/28/2020
