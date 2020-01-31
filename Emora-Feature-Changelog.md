@@ -1,15 +1,19 @@
 # Coming soon
-* v1.4
-* 100% to Emora
 * Changes:
     * Exhandler added
-    * Improved customized intent
     * STDM for stop edge cases added
-    * Opening transformed to new STDM format
     * Hobby added
     * Family added
 
-`Note: <todo - get>`
+# 1/30/2020
+* v1.4
+* 100% to Emora
+* Changes:
+    * Improved customized intent
+    * Opening transformed to new STDM format
+    * Big fixes to Music and Movies
+
+`Note: de27e73018dd50d0ab89c0abe6e2c01491037222`
 
 # 1/29/2020
 * v1.3
