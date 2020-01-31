@@ -1,9 +1,10 @@
-# Coming soon
+# 1/31/2020
+* v1.5
+* 100% to Emora
 * Changes:
     * Exhandler added
     * STDM for stop edge cases added
-    * Hobby added
-    * Family added
+    * Ran cobot update to increase memory reservation of modules and deploy exhandler module
 
 # 1/30/2020
 * v1.4
