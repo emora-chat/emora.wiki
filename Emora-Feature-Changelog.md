@@ -11,7 +11,7 @@
 * Changes:
     * Improved customized intent
     * Opening transformed to new STDM format
-    * Big fixes to Music and Movies
+    * Bug fixes to Music and Movies
 
 `Note: de27e73018dd50d0ab89c0abe6e2c01491037222`
 
