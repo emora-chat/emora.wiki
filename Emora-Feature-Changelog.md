@@ -1,10 +1,17 @@
+# 2/1/2020
+* v1.6
+* 100% to Emora
+* Changes:
+    * Fixed NLU bug in opening that didn't handle negation correctly
+    * Better error handling added to Customized Intent 
+
 # 1/31/2020
 * v1.5
 * 100% to Emora
 * Changes:
-    * Exhandler added
-    * STDM for stop edge cases added
-    * Ran cobot update to increase memory reservation of modules and deploy exhandler module
+    * Jason's Exception handler added (covers Food items mainly) (exhandler)
+    * State machine added for handling currently unhandled cases of user trying to stop the conversation (stophandler)
+    * Ran cobot update to increase memory reservation of modules and deploy exception handler module
 
 `Note: 76b3a04a81554a82e1a6777dd4a46855a6e7eb2e`
 
