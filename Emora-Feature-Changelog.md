@@ -1,3 +1,12 @@
+# 2/2/2020
+* v1.7
+* 100% to Emora
+* Changes:
+    * Initial Hobby component added
+    * Cobot bug fix (for State Manager persist_state())
+
+`Commit: a3549cca599932b7de024b938c49357e1a9f22f0` 
+
 # 2/1/2020
 * v1.6
 * 100% to Emora
