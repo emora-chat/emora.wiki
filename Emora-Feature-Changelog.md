@@ -1,15 +1,13 @@
-# In Progress
+# 2/26/2020
 * v1.8
 * Changes:
     * Hobby updated (content)
     * Opening updated (diversity)
     * Exhandler updated
     * Sports updated (content)
-    * News added
     * Family added
-    * Memory reservation increased for Pets (but Pets is not deployed) 
 
-`Commit: a3549cca599932b7de024b938c49357e1a9f22f0`
+`Commit: `
 
 # 2/2/2020
 * v1.7
