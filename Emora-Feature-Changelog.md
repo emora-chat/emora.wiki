@@ -1,3 +1,15 @@
+# In Progress
+* v1.8
+* Changes:
+    * Hobby updated
+    * Exhandler updated
+    * Sports updated
+    * News added
+    * Family added
+    * Memory reservation increased for Pets (but Pets is not deployed) 
+
+`Commit: a3549cca599932b7de024b938c49357e1a9f22f0`
+
 # 2/2/2020
 * v1.7
 * 100% to Emora
