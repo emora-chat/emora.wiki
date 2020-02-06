@@ -7,7 +7,7 @@
     * Sports updated (content)
     * Family added
 
-`Commit: `
+`Commit: b0942e111c5ae2ac935a98af162ff5b8a474dea8`
 
 # 2/2/2020
 * v1.7
