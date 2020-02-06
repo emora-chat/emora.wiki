@@ -1,9 +1,10 @@
 # In Progress
 * v1.8
 * Changes:
-    * Hobby updated
+    * Hobby updated (content)
+    * Opening updated (diversity)
     * Exhandler updated
-    * Sports updated
+    * Sports updated (content)
     * News added
     * Family added
     * Memory reservation increased for Pets (but Pets is not deployed) 
