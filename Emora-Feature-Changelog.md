@@ -1,8 +1,10 @@
-# 2/7/2020
+# 2/7/2020 (9:58 PM)
 * v1.9
 * Changes:
     * Bug fixes to sports (may still be one critical bug about user attributes, monitoring)
     * Removed Hobby, Family, Fallback transitions (based on recent rating distribution in tandem with user attribute bug above)
+
+`Commit: a1c1cd80b143c2a15ed4794b87238a78c59d0eaf`
 
 # 2/5-6/2020
 * v1.8b,c
