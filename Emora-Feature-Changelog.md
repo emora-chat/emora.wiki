@@ -1,4 +1,17 @@
-# 2/26/2020
+# 2/7/2020
+* v1.9
+* Changes:
+    * Bug fixes to sports (may still be one critical bug about user attributes, monitoring)
+    * Removed Hobby, Family, Fallback transitions (based on recent rating distribution in tandem with user attribute bug above)
+
+# 2/5-6/2020
+* v1.8b,c
+* Changes:
+    * Bug fixes to opening and topic suggestion
+    * Update to Sports
+    * Update to Exhandler
+
+# 2/3/2020
 * v1.8
 * Changes:
     * Hobby updated (content)
@@ -6,6 +19,7 @@
     * Exhandler updated
     * Sports updated (content)
     * Family added
+
 
 `Commit: b0942e111c5ae2ac935a98af162ff5b8a474dea8`
 
