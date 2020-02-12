@@ -1,3 +1,13 @@
+# 2/12/2020 (1:43 PM)
+* v1.11 (whoops, could've used 1.10 but I thought that was the previous version) 
+* Changes:
+    * Updates and Bug fixes to sports 
+    * Updates to Music/Movies
+    * Added Hobby (initial reading conversation)
+    * Added Family (valentines day plans)
+
+`Commit: 48141ccb63d8f1be55a62379bf59bb97e5fb044b`
+
 # 2/7/2020 (9:58 PM)
 * v1.9
 * Changes:
