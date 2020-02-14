@@ -1,3 +1,11 @@
+# 2/13/2020 (5:40 PM)
+* v1.12
+* Changes:
+    * Updates to Opening (added Valentines Day opening)
+    * Updates to Hobby (better error handling of opening turn)
+
+`Commit: 0e1c06dbc84912abcc95a7e6b15773db3cf18a7c`
+
 # 2/12/2020 (1:43 PM)
 * v1.11 (whoops, could've used 1.10 but I thought that was the previous version) 
 * Changes:
