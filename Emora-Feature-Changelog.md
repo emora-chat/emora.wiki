@@ -4,7 +4,8 @@
     * Updates to Opening (added teleportation talk after opening, before moving on to general topic prompt)
     * Added Pets
 
-`Commit: 91467d6b005142ce86bfb7762c9ac7bb913bfdd2`
+`Commit: 4c9c8c4163eaa182f0914470883a2e3a4db6f6a6 (most updated version, small bug fixes)`
+
 
 # 2/13/2020 (5:40 PM)
 * v1.12
