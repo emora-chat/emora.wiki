@@ -1,3 +1,15 @@
+# 2/20/2020 ()
+* v2.0
+* Changes:
+    * Unified transitioning architecture based on topic transitions
+    * Added Family (lowest priority topic)
+
+```
+Commit: 
+e2f2a9e546ef960cc9702d1791e4e753b0058946 (fixed missing "Hi Alexa Prize Socialbot" opening if topic initiated during Launch Request)
+eb866d3fef95f91daf239e8c67032a272326e811 (orig)
+```
+
 # 2/14/2020 (10:21 PM)
 * v1.13
 * Changes:
