@@ -12,4 +12,6 @@ Currently, most of the queries with a chitchat intent are classified as a specif
 
 
 Current solution: ( Ali's Opinion:) ) sticking with the current implementation (send the user to one of the components) 
+
+
 The best solution: Having a good chit chat component
