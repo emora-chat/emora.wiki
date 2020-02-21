@@ -1,4 +1,4 @@
-Should we have a chitchat component?
+## Should we have a chitchat component?
 
 Currently, most of the queries with a chitchat intent are classified as a specific topic (Movies, music)
 
