@@ -1,7 +1,7 @@
 # 2/20/2020 ()
 * v2.0
 * Changes:
-    * Unified transitioning architecture based on topic transitions
+    * Unified dialogue management architecture that initiates topic transitions (instead of just reacts)
     * Added Family (lowest priority topic)
 
 ```
