@@ -6,6 +6,7 @@
 
 ```
 Commit: 
+05c5b1c1cce5afff8343795768b72c490e59ea88 (fixed missing Amazon profanity classifier)
 e2f2a9e546ef960cc9702d1791e4e753b0058946 (fixed missing "Hi Alexa Prize Socialbot" opening if topic initiated during Launch Request)
 eb866d3fef95f91daf239e8c67032a272326e811 (orig)
 ```
