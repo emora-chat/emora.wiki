@@ -1,3 +1,9 @@
+# 2/21/2020 ()
+* v2.1
+* Changes:
+    * Bug fixes to Sports and increased conversational depth for Sports
+
+
 # 2/20/2020 ()
 * v2.0
 * Changes:
