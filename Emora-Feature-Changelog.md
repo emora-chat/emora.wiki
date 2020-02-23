@@ -1,3 +1,11 @@
+# 2/23/2020 ()
+* v2.1b
+* Changes:
+    * Bug fixes to hobby repeating itself
+    * Topic transition updated to handle frustration of user
+
+`Commit: ff038cab5edfabdf9595882d9bdb9cb510f4cf92`
+
 # 2/21/2020 ()
 * v2.1
 * Changes:
