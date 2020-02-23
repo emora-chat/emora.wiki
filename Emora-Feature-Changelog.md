@@ -3,6 +3,7 @@
 * Changes:
     * Bug fixes to hobby repeating itself
     * Topic transition updated to handle frustration of user
+    * Modified Movies response to unrecognized response to "what is the last movie you liked"
 
 `Commit: ff038cab5edfabdf9595882d9bdb9cb510f4cf92`
 
