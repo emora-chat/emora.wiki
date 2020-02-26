@@ -5,7 +5,7 @@
     * Added birthday
     * more topic-switch request NLU handled
 
-`Commit: ff038cab5edfabdf9595882d9bdb9cb510f4cf92`
+`Commit:`
 
 # 2/23/2020 (2:47 AM)
 * v2.1b
