@@ -1,3 +1,12 @@
+# 2/25/2020 (7:04 PM)
+* v2.3
+* Changes:
+    * Added VR
+    * Added birthday
+    * more topic-switch request NLU handled
+
+`Commit: ff038cab5edfabdf9595882d9bdb9cb510f4cf92`
+
 # 2/23/2020 (2:47 AM)
 * v2.1b
 * Changes:
