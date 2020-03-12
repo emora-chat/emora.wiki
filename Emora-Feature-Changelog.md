@@ -1,3 +1,12 @@
+# 3/12/2020 (3:23 PM)
+* v2.4
+* Changes:
+    * Added Coronavirus right after Opening
+    * Added transitions between Coronavirus -> Pets, VR, Sports
+    * Updated Opening Natexes when giving statistics
+
+
+`Commit: 3c7e4eef1a2528294b7aa0ea2952262f2e69d02d`
 
 # 2/26/2020 (4:27 PM)
 * v2.3b
