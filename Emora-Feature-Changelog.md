@@ -1,10 +1,19 @@
+# 3/17/2020 (6:44 PM)
+* v2.5
+* Changes:
+    * Added Coronavirus Opinion based opening (randomly selects info-based or opinion-based)
+    * Added inter-topic transitions (to replace random jumping)
+    * Added Travel
+    * Updated Pets
+
+`Commit: 03f9ae8be32c6338e42af491f4f681101f7950df`
+
 # 3/12/2020 (3:23 PM)
 * v2.4
 * Changes:
     * Added Coronavirus right after Opening
     * Added transitions between Coronavirus -> Pets, VR, Sports
     * Updated Opening Natexes when giving statistics
-
 
 `Commit: 3c7e4eef1a2528294b7aa0ea2952262f2e69d02d`
 
