@@ -3,6 +3,7 @@
 * Changes:
     * Added Coronavirus Opinion based opening (randomly selects info-based or opinion-based)
     * Added inter-topic transitions (to replace random jumping)
+    * Added Autonomous Vehicles
     * Added Travel
     * Updated Pets
 
