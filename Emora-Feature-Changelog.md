@@ -3,6 +3,7 @@
 * Changes:
     * Ran Cobot Update - caused Live module to reboot with no warning!!
     * Pushed faster but untested version of system to quickly stabilize Live module rebooting (Dialogue Manager model loading)
+    * Added EVI as NLP preprocessing only
     
     * After initial push:
         * Fixed DM globals bug (causing bad responses on topic switch requests and when topics exhausted)
