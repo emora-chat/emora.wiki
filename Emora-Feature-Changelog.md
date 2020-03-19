@@ -1,3 +1,14 @@
+# 3/19/2020 (6:44 PM)
+* v2.6
+* Changes:
+    * Ran Cobot Update - caused Live module to reboot with no warning!!
+    * Pushed faster but untested version of system to quickly stabilize Live module rebooting (Dialogue Manager model loading)
+    
+    * After initial push:
+        * Fixed DM globals bug (causing bad responses on topic switch requests and when topics exhausted)
+
+`Commit: 7bdcf50bae38c543a355389f4a87077499b655cb`
+
 # 3/17/2020 (6:44 PM)
 * v2.5
 * Changes:
