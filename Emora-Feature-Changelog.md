@@ -1,4 +1,13 @@
 # 3/19/2020 (12:38 AM)
+* v2.7
+* Changes:
+    * Update to Sports to fix timeout by removing prints, monitor to see if helped
+    * Update to information used in Jason's Coronavirus
+    * Update to Travel (cities list)
+
+`Commit:`
+
+# 3/19/2020 (12:38 AM)
 * v2.6
 * Changes:
     * Ran Cobot Update - caused Live module to reboot with no warning!!
