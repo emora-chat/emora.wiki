@@ -6,6 +6,7 @@
     * Update to Travel (cities list)
 
 `Commit: 24c3482c248b17508b43782fe016120b0346492d`
+`Commit: 905ce43a88d207ddd7a9fc3475e37f192b90942b` - increased DM timeout (3/20 2:51 AM)
 
 # 3/19/2020 (12:38 AM)
 * v2.6
