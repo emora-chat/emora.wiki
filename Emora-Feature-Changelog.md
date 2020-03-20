@@ -1,7 +1,7 @@
 # 3/19/2020 (11:26 PM)
 * v2.7
 * Changes:
-    * Update to Sports to fix timeout by removing prints, monitor to see if helped
+    * Update to Sports regarding Coronavirus and to fix timeout by removing prints (monitor to see if helped)
     * Update to information used in Jason's Coronavirus
     * Update to Travel (cities list)
 
