@@ -1,4 +1,4 @@
-# 3/24/2020 (1:00 PM)
+# 3/24/2020 (2:40 PM)
 * v2.8
 * Changes:
     * Update to information used in Jason's Coronavirus
@@ -8,7 +8,7 @@
     * Removed Selfdriving component as suggested topic, available if topic requested
     * Added transitions between travel and other topics, low priority to monitor significant travel Macro bug fix
 
-`Commit: `
+`Commit: 2570812ac22692783cd3f58c4233ab03b9c520f3
 
 # 3/19/2020 (11:26 PM)
 * v2.7
