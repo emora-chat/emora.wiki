@@ -1,7 +1,7 @@
 # 3/24/2020 (2:40 PM)
 * v2.8
 * Changes:
-    * Update to information used in Jason's Coronavirus
+    * Updated stats used in Jason's Coronavirus
     * Jason's Coronavirus after opening, James' Coronavirus if topic requested
     * Bug fixes for Travel and Pets
     * Update to Movies/Music
