@@ -1,3 +1,15 @@
+# 3/24/2020 (1:00 PM)
+* v2.8
+* Changes:
+    * Update to information used in Jason's Coronavirus
+    * Jason's Coronavirus after opening, James' Coronavirus if topic requested
+    * Bug fixes for Travel and Pets
+    * Update to Movies/Music
+    * Removed Selfdriving component as suggested topic, available if topic requested
+    * Added transitions between travel and other topics, low priority to monitor significant travel Macro bug fix
+
+`Commit: `
+
 # 3/19/2020 (11:26 PM)
 * v2.7
 * Changes:
