@@ -3,7 +3,7 @@
 * Changes:
     * Updated stats used in Jason's Coronavirus
     * Jason's Coronavirus after opening, James' Coronavirus if topic requested
-    * Bug fixes for Travel and Pets
+    * Bug fixes for Travel and Pets, added open domain questions for both components
     * Update to Movies/Music: backlogging unpicked questions if the score was overwritten; readability and style enhancements
     * Removed Selfdriving component as suggested topic, available if topic requested
     * Added transitions between travel and other topics, low priority to monitor significant travel Macro bug fix
