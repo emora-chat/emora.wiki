@@ -6,7 +6,7 @@
     * Fixed bug in travel_topic_switch and coronavirus_op_topic_switch
     * Added early exit condition on augmented reality if person does not know anything about it
 
-`Commit: 2570812ac22692783cd3f58c4233ab03b9c520f3`
+`Commit:`
 
 # 3/24/2020 (2:40 PM)
 * v2.8
