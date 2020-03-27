@@ -1,12 +1,13 @@
-# 3/26/2020 (In progress)
+# 3/26/2020 (11:01 PM)
 * v2.9
 * Changes:
     * If person says no to talking about coronavirus, skip all coronavirus-related transitions and pick first topic
     * Removed CancelIntent as exit condition, "alexa cancel" handled in stop_handler state machine
     * Fixed bug in travel_topic_switch and coronavirus_op_topic_switch
     * Added early exit condition on augmented reality if person does not know anything about it
+    * Moved Eviresponsegetter and amazonintent into same NLP parallel slot to reduce latency
 
-`Commit:`
+`Commit: 7e107f3503f328a4679c5ac5e0d006c96d0653f1`
 
 # 3/24/2020 (2:40 PM)
 * v2.8
