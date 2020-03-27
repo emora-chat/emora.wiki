@@ -8,6 +8,7 @@
     * Moved Eviresponsegetter and amazonintent into same NLP parallel slot to reduce latency
 
 `Commit: 7e107f3503f328a4679c5ac5e0d006c96d0653f1`
+`Commit: acc540fe9a54c9a719a0422bb6ecefe6477da0c5` - fixed movie bug (3/27 - 12:40 AM)
 
 # 3/24/2020 (2:40 PM)
 * v2.8
