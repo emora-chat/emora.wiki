@@ -2,13 +2,15 @@
 * v2.10
 * Changes:
     * Removed Jason's coronavirus until facts are updated
-    * Added general activity to opening
+    * Added general activity as opening topic
     * Update to Movies
     * Update to Music
     * Update to Sports
     * Fixed priority of transitions to demote some less-mature components
 
 `Commit: 196a65c467f7d1383f6a64423673f80fb0b32017`
+
+`9fff4aedae35ff43c70f1f26443f0a05207311511` - (3/30 3:05 AM) added updated coronavirus_op as alternate opening topic
 
 # 3/26/2020 (11:01 PM)
 * v2.9
