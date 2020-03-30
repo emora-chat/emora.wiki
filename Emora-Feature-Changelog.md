@@ -1,3 +1,15 @@
+# 3/29/2020 (11:22 PM)
+* v2.10
+* Changes:
+    * Removed Jason's coronavirus until facts are updated
+    * Added general activity to opening
+    * Update to Movies
+    * Update to Music
+    * Update to Sports
+    * Fixed priority of transitions to demote some less-mature components
+
+`Commit: 196a65c467f7d1383f6a64423673f80fb0b32017`
+
 # 3/26/2020 (11:01 PM)
 * v2.9
 * Changes:
