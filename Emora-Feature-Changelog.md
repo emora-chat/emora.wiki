@@ -1,3 +1,11 @@
+# 4/01/2020 (4:35 AM)
+* v2.11
+* Changes:
+    * Added small April Fools Day acknowledgement to opening
+    * Updated coronavirus total in coronavirus_op
+
+`Commit: 5046f6c25cf7c540877d63edb2e4200f917de6ca`
+
 # 3/29/2020 (11:22 PM)
 * v2.10
 * Changes:
