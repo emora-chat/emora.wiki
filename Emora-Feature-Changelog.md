@@ -1,3 +1,10 @@
+# 4/02/2020 (2:25 AM)
+* v2.12
+* Changes:
+    * Removed April Fools Day
+
+`Commit: 14a5fabe5d2bf852400a725fffd1467d326ea0fb`
+
 # 4/01/2020 (4:35 AM)
 * v2.11
 * Changes:
