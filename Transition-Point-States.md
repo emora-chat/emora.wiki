@@ -4,7 +4,8 @@ think would be useful for other components to transition to,
 document it below using the following format.
 
 ```
-## exact_state_name
+exact_state_name:
+
 Description of the state's purpose.
 Description of all necessary variables, with their exact names.
 Example of what Emora will say from this state, or example
