@@ -12,7 +12,7 @@ Document all variables you capture as user attributes with their exact names and
 | --- | --- |
 | username | string |
 | gender | string |
-| user_type | string |
+| user_type | string ("new", "freq", "infreq") |
 
 
 ## Family
