@@ -8,8 +8,11 @@ Document all variables you capture as user attributes with their exact names and
 
 ## Opening
 
-| username | string |
+| name | type |
 | --- | --- |
+| username | string |
+| gender | string |
+| user_type | string |
 
 
 ## Family
