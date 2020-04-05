@@ -1,3 +1,11 @@
+# 4/05/2020 (4:03 PM)
+* v2.13d
+* Changes:
+    * Updated stop handler (i wanna end this conversation, i dont wanna talk with you, etc)
+    * Removed travel from being suggested until updates are available
+
+`Commit: e3ee6746253c682f772907aa6c08fc2b729cca46`
+
 # 4/02/2020 (10:23 PM)
 * v2.13
 * Changes:
