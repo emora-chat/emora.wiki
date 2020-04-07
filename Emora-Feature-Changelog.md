@@ -1,3 +1,13 @@
+# 4/07/2020 (6:47 PM)
+* v2.14
+* Changes:
+    * Movies Update/Bug fixes
+    * Music Update/Bug fixes
+    * Added Jason's coronavirus as third opening option
+    * Entity Linker bug fix
+
+`Commit: 869e073e4807882001ca2bb37ec961c6a8df8afa`
+
 # 4/06/2020 (4:59 AM)
 * v2.13e
 * Changes:
