@@ -3,7 +3,7 @@
 * Changes:
     * Movies Update/Bug fixes
     * Music Update/Bug fixes
-    * Added Jason's coronavirus as third opening option
+    * Added Jason's coronavirus as third first topic option
     * Entity Linker bug fix
 
 `Commit: 869e073e4807882001ca2bb37ec961c6a8df8afa`
