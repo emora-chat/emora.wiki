@@ -30,7 +30,7 @@
 
 `Commit: 69bbcd56f9320e300c6e6b916dc3c591ca7fe72c`
 
-`Commit: 2268a932fbbbe7966d12dc2e4ffb218a92be9946` (12:29 AM) v2.13b - added handler of uncovered topic switch requests
+`Commit: 2268a932fbbbe7966d12dc2e4ffb218a92be9946` (12:29 AM 4/03) v2.13b - added handler of uncovered topic switch requests
 
 `Commit: d5aa6a1768a99e6d33fe8ebb5b2fcea2acb31c00` (9:36 AM 4/04) v2.13c - removed birthday component, removed one-word "sleep" from stop handler
 
