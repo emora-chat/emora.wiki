@@ -1,3 +1,10 @@
+# 4/06/2020 (4:59 AM)
+* v2.13e
+* Changes:
+    * Added error handling to DM for gate/memory loading for component names that have been removed
+
+`Commit: 86d9da5b1f7b6bc75e7963112cbc752b5e7f5edb`
+
 # 4/05/2020 (4:03 PM)
 * v2.13d
 * Changes:
