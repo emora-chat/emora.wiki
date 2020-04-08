@@ -1,3 +1,10 @@
+# 4/08/2020 (3:35 PM)
+* v2.15
+* Changes:
+    * Removed activity as first topic, but made it option after coronavirus opinion (James)
+
+`Commit: 38d0feecb712a1643da7e6f13873203600641214`
+
 # 4/07/2020 (6:47 PM)
 * v2.14
 * Changes:
