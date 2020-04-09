@@ -1,3 +1,11 @@
+# 4/08/2020 (11:03 PM)
+* v2.16
+* Changes:
+    * Added updated Travel
+    * Added early exit to VR if user not interested in AR, shortened AR last question sequence
+
+`Commit: 04608a587c5d51bdf0f5fd39dfe416b4f9d1c3af`
+
 # 4/08/2020 (3:35 PM)
 * v2.15
 * Changes:
