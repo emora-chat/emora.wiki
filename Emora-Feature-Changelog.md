@@ -5,7 +5,9 @@
     * Added early exit to VR if user not interested in AR, shortened AR last question sequence
 
 `Commit: 04608a587c5d51bdf0f5fd39dfe416b4f9d1c3af`
+
 `3163ab64a33aabc29aa2811faf0d1cb550213b1e` (1:05 PM 4/09 2.16b - sports update - soccer and baseball added)
+
 `d60668ed4446f1417e613af5025546b969f82827` (2:03 PM 4/09 2.16b - movies update)
 
 # 4/08/2020 (3:35 PM)
