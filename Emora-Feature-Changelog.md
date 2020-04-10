@@ -10,6 +10,8 @@
 
 `d60668ed4446f1417e613af5025546b969f82827` (2:03 PM 4/09 2.16b - movies update)
 
+`67981e38b10197c233165c66055246ce6e49d2d8` (11:39 PM 4/09 2.16b - entity linker bug fix)
+
 # 4/08/2020 (3:35 PM)
 * v2.15
 * Changes:
