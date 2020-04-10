@@ -3,6 +3,7 @@
 * Changes:
     * Added updated Travel
     * Added early exit to VR if user not interested in AR, shortened AR last question sequence
+* Score: 3.70 (385)
 
 `Commit: 04608a587c5d51bdf0f5fd39dfe416b4f9d1c3af`
 
@@ -16,6 +17,7 @@
 * v2.15
 * Changes:
     * Removed activity as first topic, but made it option after coronavirus opinion (James)
+* Score: 3.63 (190)
 
 `Commit: 38d0feecb712a1643da7e6f13873203600641214`
 
@@ -26,6 +28,7 @@
     * Music Update/Bug fixes
     * Added Jason's coronavirus as third first topic option
     * Entity Linker bug fix
+* Score: 3.46 (295)
 
 `Commit: 869e073e4807882001ca2bb37ec961c6a8df8afa`
 
@@ -33,6 +36,7 @@
 * v2.13e
 * Changes:
     * Added error handling to DM for gate/memory loading for component names that have been removed
+* Score: 3.55 (604)
 
 `Commit: 86d9da5b1f7b6bc75e7963112cbc752b5e7f5edb`
 
@@ -41,6 +45,7 @@
 * Changes:
     * Updated stop handler (i wanna end this conversation, i dont wanna talk with you, etc)
     * Removed travel from being suggested until updates are available
+* Score: 3.46 (156)
 
 `Commit: e3ee6746253c682f772907aa6c08fc2b729cca46`
 
