@@ -1,3 +1,14 @@
+# 4/10/2020 ( PM)
+* v2.17
+* Changes:
+    * Updated Pet
+    * Updated Travel
+    * Bug Fix to Entity Linker
+    * Small language addition to opening if haven't met person before
+    * If user says "idk" to first AR utterance, exit AR convo
+
+`Commit:`
+
 # 4/08/2020 (11:03 PM)
 * v2.16
 * Changes:
