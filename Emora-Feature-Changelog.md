@@ -20,6 +20,8 @@
 
 `2163d2a983c7f0e346e6504ef34debf54415c95d` (10:29 PM 4/10 - sports update)
 
+`6c2ce6f164a600aaf4afa01d69835216ede88291` (1:43 AM 4/11 - critical entity linker bug patch (monitor for success) )
+
 # 4/08/2020 (11:03 PM)
 * v2.16
 * Changes:
