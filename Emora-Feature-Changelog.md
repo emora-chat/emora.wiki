@@ -7,13 +7,13 @@
 | v2.16  | 3.62 | 164
 | v2.16b | 3.70 | 385
 
-# 4/11/2020 (5: PM)
+# 4/11/2020 (5:51 PM)
 * v2.18
 * Changes:
     * added Easter opening
     * updated topic switch request phrases
 
-`Commit: `
+`Commit: d2e69fc7b7159c63c713d21cccb421ab03127a35`
 
 # 4/10/2020 (8:57 PM)
 * v2.17
