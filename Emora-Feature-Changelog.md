@@ -7,7 +7,7 @@
 | v2.16  | 3.62 | 164
 | v2.16b | 3.70 | 385
 
-# 4/10/2020 ( PM)
+# 4/10/2020 (8:57 PM)
 * v2.17
 * Changes:
     * Updated Pet
@@ -16,7 +16,7 @@
     * Small language addition to opening if haven't met person before
     * If user says "idk" to first AR utterance, exit AR convo
 
-`Commit:`
+`Commit: aa7a1b5aeb794d852a7de665b01effac7e84938c`
 
 # 4/08/2020 (11:03 PM)
 * v2.16
