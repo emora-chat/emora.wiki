@@ -12,7 +12,20 @@
 | 04-11 to 04-11 | Emora2.17  | 3.50 | 3.33,3.67 |  114 |
 | 04-11 to 04-11 | Emora2.17b | 3.50 | 3.37,3.62 |  221 |
 | 04-11 to 04-13 | Emora2.18  | 3.58 | 3.50,3.66 |  544 |
-| 04-13 to 04-14 | Emora2.19  | 3.74 | 3.67,3.82 |  568 |
+| 04-13 to 04-14 | Emora2.19  | 3.76 | 3.69,3.83 |  632 |
+
+# 4/14/2020 (7:50 PM)
+* v2.20
+* Changes:
+    * movies update
+    * music update
+    * pets update
+    * travel update
+    * coronavirus (jason) ends with activity
+    * activity goes to life components 100%, if appropriate
+    * life components as regular priority suggestion
+
+`Commit:`
 
 # 4/13/2020 (2:50 AM)
 * v2.19
@@ -20,7 +33,7 @@
     * removed Easter opening
     * movies update
     * coronavirus Op ends only with activity
-    * activity goes to life components, if appropriate
+    * activity goes to life components 50%, if appropriate
     * life components as low-priority random suggestion
 
 `Commit: d7b2029fc2673a3d49c65ac23bd144041c69f7c0`
