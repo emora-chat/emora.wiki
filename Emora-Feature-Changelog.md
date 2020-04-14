@@ -14,7 +14,7 @@
 | 04-11 to 04-13 | Emora2.18  | 3.58 | 3.50,3.66 |  544 |
 | 04-13 to 04-14 | Emora2.19  | 3.76 | 3.69,3.83 |  632 |
 
-# 4/14/2020 (7:50 PM)
+# 4/14/2020 (7:47 PM)
 * v2.20
 * Changes:
     * movies update
@@ -25,7 +25,7 @@
     * activity goes to life components 100%, if appropriate
     * life components as regular priority suggestion
 
-`Commit:`
+`Commit: 09a1a72ee48b5f972993d2caeac2e4f1c617c57f`
 
 # 4/13/2020 (2:50 AM)
 * v2.19
