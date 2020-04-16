@@ -12,7 +12,8 @@
 | 04-11 to 04-11 | Emora2.17  | 3.50 | 3.33,3.67 |  114 |
 | 04-11 to 04-11 | Emora2.17b | 3.50 | 3.37,3.62 |  221 |
 | 04-11 to 04-13 | Emora2.18  | 3.58 | 3.50,3.66 |  544 |
-| 04-13 to 04-14 | Emora2.19  | 3.76 | 3.69,3.83 |  632 |
+| 04-13 to 04-14 | Emora2.19  | 3.74 | 3.67,3.81 |  655 |
+| 04-14 to 04-15 | Emora2.20  | 3.64 | 3.56,3.73 |  431 |
 
 # 4/14/2020 (7:47 PM)
 * v2.20
@@ -26,6 +27,7 @@
     * life components as regular priority suggestion
 
 `Commit: 09a1a72ee48b5f972993d2caeac2e4f1c617c57f`
+`3a1a4bef11cd5b1b65c63aacc43b70e546e5e7a6` (4/15 8:19PM 2.20b - DM upgraded to 9 worker threads from 5, Amazon conducting load testing tonight)
 
 # 4/13/2020 (2:50 AM)
 * v2.19
