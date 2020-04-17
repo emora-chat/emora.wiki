@@ -17,6 +17,16 @@
 | 04-16 to 04-16 | Emora2.20b | 3.55 | 3.45,3.65 |  321 |
 | 04-16 to 04-17 | Emora2.21  | 3.50 | 3.39,3.61 |  292 |
 
+# 4/17/2020 (7:42 PM)
+* v2.22
+* Changes:
+    * demoted outdoors from common error transition out of activity
+    * first topic is James coronavirus; Jason's if requested (based on 0.1-0.2 average score difference through a/b test results)
+    * updated pets
+    * updated travel
+
+`Commit: a5b887fdc456cf049293046f48d20f30fb985e80`
+
 # 4/17/2020 (1:31 PM)
 * v2.21b
 * Changes:
