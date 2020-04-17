@@ -21,7 +21,7 @@
 * v2.21b
 * Changes:
     * movies/music update
-    * breaking news, random after long components (VR,music,movies) and if no transitions found
+    * breaking news, random after long components (VR,music,movies) or if no preplanned transitions found
 
 `Commit: 3dc94410ac0354cbacddc1ffcd32290ffa12bae4`
 
