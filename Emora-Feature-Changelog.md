@@ -17,6 +17,14 @@
 | 04-16 to 04-16 | Emora2.20b | 3.55 | 3.45,3.65 |  321 |
 | 04-16 to 04-17 | Emora2.21  | 3.69 | 3.52,3.87 |  104 |
 
+# 4/17/2020 (1:31 PM)
+* v2.21b
+* Changes:
+    * movies/music update
+    * breaking news, random after long components (VR,music,movies) and if no transitions found
+
+`Commit: 3dc94410ac0354cbacddc1ffcd32290ffa12bae4`
+
 # 4/16/2020 (4:18 PM)
 * v2.21
 * Changes:
