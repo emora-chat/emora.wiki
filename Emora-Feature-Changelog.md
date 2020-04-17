@@ -13,7 +13,18 @@
 | 04-11 to 04-11 | Emora2.17b | 3.50 | 3.37,3.62 |  221 |
 | 04-11 to 04-13 | Emora2.18  | 3.58 | 3.50,3.66 |  544 |
 | 04-13 to 04-14 | Emora2.19  | 3.74 | 3.67,3.81 |  655 |
-| 04-14 to 04-15 | Emora2.20  | 3.64 | 3.56,3.73 |  431 |
+| 04-14 to 04-16 | Emora2.20  | 3.64 | 3.56,3.72 |  484 |
+| 04-16 to 04-16 | Emora2.20b | 3.55 | 3.45,3.65 |  321 |
+| 04-16 to 04-17 | Emora2.21  | 3.69 | 3.52,3.87 |  104 |
+
+# 4/16/2020 (4:18 PM)
+* v2.21
+* Changes:
+    * pets update (Xiang updates plus Sarah language fixes)
+    * coronavirus (james) rare repetition case fixed
+    * small frustration update with more coverage
+
+`Commit: 1c80287d79ff6fdc3b0034ba52defba3dfdf7716`
 
 # 4/14/2020 (7:47 PM)
 * v2.20
