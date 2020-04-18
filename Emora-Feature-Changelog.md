@@ -22,10 +22,11 @@
 * Changes:
     * demoted outdoors from common error transition out of activity
     * first topic is James coronavirus; Jason's if requested (based on 0.1-0.2 average score difference through a/b test results)
-    * updated pets
-    * updated travel
+    * updated pets, travel
+
 
 `Commit: a5b887fdc456cf049293046f48d20f30fb985e80`
+`Commit: 284c4c3e53966e3572382fb3fb9a5fbd5b9e9fba` (8:44 PM - updated movies,sports)
 
 # 4/17/2020 (1:31 PM)
 * v2.21b
