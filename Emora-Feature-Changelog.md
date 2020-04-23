@@ -17,6 +17,15 @@
 | 04-16 to 04-16 | Emora2.20b | 3.55 | 3.45,3.65 |  321 |
 | 04-16 to 04-17 | Emora2.21  | 3.50 | 3.39,3.61 |  292 |
 
+# 4/23/2020 (3:33 PM)
+* v2.23
+* Changes:
+    * updated pets, travel, music, sports
+    * updated coronavirus stats Jason
+    * removed stop intent classification due to false positives with high probability (no way to ignore), relying on stop handler only now
+
+`Commit: 28e8ee10e0e241c3000f85f74dd9dfc50e818105`
+
 # 4/17/2020 (7:42 PM)
 * v2.22
 * Changes:
