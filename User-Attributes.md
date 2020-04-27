@@ -21,7 +21,7 @@ All sports attributes are in "user_attributes" - "favorites" - ..
 | favsport | string | ("basketball","soccer", ...) |
 | nbagames | string | ("202000101GSW" .... ) |
 | favplayer | string | ("Stephen Curry", "Lebron James", "Michael Jordan", ...)  |
-| location | string | ("Atlanta", "Los Angeles" ...)  -- only nba teams' locations |
+| location | string | ("Atlanta", "Los Angeles" ...)  |
 | favteam | string | ("Golden State Warriors", ...) |
 
 ## Family
