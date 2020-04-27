@@ -17,6 +17,14 @@
 | 04-16 to 04-16 | Emora2.20b | 3.55 | 3.45,3.65 |  321 |
 | 04-16 to 04-17 | Emora2.21  | 3.50 | 3.39,3.61 |  292 |
 
+# 4/27/2020 (3:56 AM)
+* v2.24
+* Changes:
+    * added new opening (A/B test with current version) - introductory opening, early exit handling, shorter corona
+    * updated VR language
+
+`Commit: 27265ffbbcf8303f636f49e87cb08db6fb61f64e`
+
 # 4/23/2020 (3:33 PM)
 * v2.23
 * Changes:
