@@ -27,4 +27,12 @@ Document all variables you capture as user attributes with their exact names and
 
 ## Self-driving cars
 
-## ...
+## Sports
+All sports attributes are in "user_attributes" - "favorites" - ..
+| name | type |
+| --- | --- |
+| favsport | string | ("basketball","soccer", ...)
+| nbagames | string | ("202000101GSW" .... )
+| favplayer | string ("Stephen Curry", "Lebron James", "Michael Jordan", ...) 
+| location | string ("Atlanta", "Los Angeles" ...)  -- only nba teams' locations
+| favteam | string ("Golden State Warriors", ...) 
