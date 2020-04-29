@@ -20,6 +20,13 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 4/29/2020 (6:17 AM)
+* v2.25
+* Changes:
+    * removed new opening - didn't seem to make an improvement over current opening
+
+`Commit: c9f7c16be9efb5e98ff6758db9d39715fe353044`
+
 # 4/27/2020 (3:56 AM)
 * v2.24
 * Changes:
