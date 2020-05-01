@@ -29,6 +29,10 @@ All sports attributes are in "user_attributes" - "favorites" - ..
 ## Hobby
 
 ## Pets
+| name | type | Example |
+| --- | --- | --- |
+| breed | string | ("husky", ...) |
+| movie | string | ("Bolt" .... ) |
 
 ## Travel
 
