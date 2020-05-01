@@ -1,18 +1,37 @@
 This page describes all of the variables that are saved to the user attribute table. 
 
-To save a variable to the user attribute table, just capture the variable using
-$var=value Natex notation, and notify the team lead that the Cobot user attribute list
-needs updating to include your variable. 
+For components within framework:
+* To save a variable to the user attribute table, just capture the variable using
+$var=value Natex notation.
 
-Document all variables you capture as user attributes with their exact names and data types below.
+For components out of framework:
+* To save a variable to the user attribute table, update the "user_attributes" field of your return response from handle_message like
+
+```
+return 
+{
+   "response": "<response>",
+   "user_attributes":
+      {
+         "gender": "female"
+      },
+   "context_manager":
+      {
+         ...
+      },
+   "score": <float value between 0 and 1>
+}
+```
+
+Document all variables you capture as user attributes with their exact names and data types below. If your component is within framework and you have variables you want to exist cross-conversation (not just cross-turn within a single conversation), indicate that on this page as well and ping Sarah on teams so she can update the storage/retrieval of these variables to Cobot.
 
 ## Opening
 
-| name | type |
-| --- | --- |
-| username | string |
-| gender | string |
-| user_type | string ("new", "freq", "infreq") |
+| name | type | values | cross-conversation|
+| --- | --- | --- | --- |
+| username | string | "sarah","tom", etc | yes
+| gender | string | "male", "female" | yes
+| user_type | string | "new", "freq", "infreq" | yes
 
 ## Sports
 All sports attributes are in "user_attributes" - "favorites" - ..
