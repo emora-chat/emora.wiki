@@ -57,6 +57,4 @@ All sports attributes are in "user_attributes" - "favorites" - ..
 
 ## Virtual Reality
 
-## Self-driving cars
-
 and so on
