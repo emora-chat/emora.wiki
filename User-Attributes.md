@@ -33,6 +33,12 @@ Document all variables you capture as user attributes with their exact names and
 | gender | string | "male", "female" | yes
 | user_type | string | "new", "freq", "infreq" | yes
 
+## Pets
+| name | type | Example |
+| --- | --- | --- |
+| breed | string | ("husky", ...) |
+| movie | string | ("Bolt" .... ) |
+
 ## Sports
 All sports attributes are in "user_attributes" - "favorites" - ..
 | name | type | Example |
@@ -43,18 +49,14 @@ All sports attributes are in "user_attributes" - "favorites" - ..
 | location | string | ("Atlanta", "Los Angeles" ...)  |
 | favteam | string | ("Golden State Warriors", ...) |
 
-## Family
+## Movies
 
-## Hobby
-
-## Pets
-| name | type | Example |
-| --- | --- | --- |
-| breed | string | ("husky", ...) |
-| movie | string | ("Bolt" .... ) |
+## Music
 
 ## Travel
 
 ## Virtual Reality
+
+## Teleportation
 
 and so on
