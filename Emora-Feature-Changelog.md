@@ -20,6 +20,12 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/2/2020 (1:34 AM)
+* v2.25
+* Changes:
+    * added new opening (A/B test with current version) back
+`Commit: b01461fb6c358361742d4114f65bee172e9e4a93`
+
 # 4/29/2020 (6:17 AM)
 * v2.25
 * Changes:
