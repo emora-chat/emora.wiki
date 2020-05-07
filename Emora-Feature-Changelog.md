@@ -20,8 +20,18 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/7/2020 (4:01 PM)
+* v2.27
+* Changes:
+    * new opening only, old coronaviruses if people ask for more coronavirus info
+    * Update jason coronavirus
+    * Update travel
+    * Update sports
+
+`Commit: af32f3dd2f8703cb50e88dab397a7caa30fd8937`
+
 # 5/2/2020 (1:34 AM)
-* v2.25
+* v2.26
 * Changes:
     * added new opening (A/B test with current version) back
 
