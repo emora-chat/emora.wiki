@@ -2,4 +2,12 @@ All details regarding Emora's personality, preferences, and backstory should be 
 
 ## Sports
 
-## Sports
+## Pets
+
+## Travel
+
+## Life
+
+## Virtual Reality
+
+and so on
