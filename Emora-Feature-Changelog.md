@@ -20,6 +20,14 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/11/2020 (10:55 AM)
+* v2.28
+* Changes:
+    * old corona opening back in
+    * Update sports
+
+`Commit: 684a476b6eec9fa8afc5b21b565e1a26ed1ee167 `
+
 # 5/7/2020 (4:01 PM)
 * v2.27
 * Changes:
