@@ -20,6 +20,15 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/12/2020 (1:34 AM)
+* v2.29
+* Changes:
+    * name+activity opening only
+    * life components added after activity and as random suggestion
+    * news added as something people can request
+
+`Commit: 0f3c86f3afec979e46989591f09cd8f27665ecca`
+
 # 5/11/2020 (10:55 AM)
 * v2.28
 * Changes:
