@@ -43,10 +43,10 @@ Document all variables you capture as user attributes with their exact names and
 All sports attributes are in "user_attributes" - "favorites" - ..
 | name | type | Example |
 | --- | --- | --- |
-| favsport | string | ("basketball","soccer", ...) |
-| nbagames | string | ("202000101GSW" .... ) |
+| favsport | list of strings | ("basketball","soccer", ...) |
+| nbagames | list of strings | ("202000101GSW" .... ) |
 | favplayer | string | ("Stephen Curry", "Lebron James", "Michael Jordan", ...)  |
-| location | string | ("Atlanta", "Los Angeles" ...)  |
+| location | list of strings | ("Atlanta", "Los Angeles" ...)  |
 | favteam | string | ("Golden State Warriors", ...) |
 
 ## Movies
