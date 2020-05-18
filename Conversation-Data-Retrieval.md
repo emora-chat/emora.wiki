@@ -1,5 +1,9 @@
 # Examples of retrieving conversational data for our bot
 
+## Beta Tester Feedback
+
+aws s3 cp s3://alexaprize/720500621654/Ratings/beta_user_ratings.csv
+
 ## Ratings
 file updated: every day 5 am
 
