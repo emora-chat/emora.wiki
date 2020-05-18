@@ -20,6 +20,22 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/18/2020 (12:15 PM)
+* v2.31
+* Changes:
+    * sports update
+    * added global nlu to all components
+
+`Commit: 88cc29f36e6eec1e093520a8b0af971fea306f8d`
+
+# 5/17/2020 (1:15 AM)
+* v2.30
+* Changes:
+    * pets update
+    * removed jasons coronavirus due to bugs
+
+`Commit: e27717754f55b0b33550317e91daa65eee29fbba`
+
 # 5/12/2020 (1:34 AM)
 * v2.29
 * Changes:
