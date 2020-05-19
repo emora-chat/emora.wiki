@@ -20,6 +20,16 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/19/2020 (11:25 AM)
+* v2.32
+* Changes:
+    * pets update
+    * travel update
+    * news update
+    * topic switch by similarity added (default version only)
+
+`Commit: 3ca51390050592cc8793912c2d6c4344cd2d5dfc`
+
 # 5/18/2020 (12:15 PM)
 * v2.31
 * Changes:
