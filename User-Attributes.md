@@ -36,6 +36,7 @@ Document all variables you capture as user attributes with their exact names and
 ## Pets
 | name | type | Example |
 | --- | --- | --- |
+| name | string | ("Max" .... ) |
 | breed | string | ("husky", ...) |
 | movie | string | ("Bolt" .... ) |
 
