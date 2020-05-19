@@ -20,6 +20,15 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/19/2020 (in progress)
+* v2.33
+* Changes:
+    * Refactored dialogue manager for improved encapsulation and topic transitioning
+    * Travel update
+    * Removed outdated breaking news
+
+`Commit:`
+
 # 5/19/2020 (11:25 AM)
 * v2.32
 * Changes:
