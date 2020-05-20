@@ -20,14 +20,17 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
-# 5/19/2020 (in progress)
+# 5/20/2020 (12:20 PM)
 * v2.33
 * Changes:
     * Refactored dialogue manager for improved encapsulation and topic transitioning
     * Travel update
     * Removed outdated breaking news
+    * Linked appropriate activity responses to coronavirus component
+    * Removed global statistics from new user greeting
+    * Fixed topic similarity Macro bug
 
-`Commit:`
+`Commit: 63d6d4c4d414fda090601192f3c5e2d251f21032`
 
 # 5/19/2020 (11:25 AM)
 * v2.32
