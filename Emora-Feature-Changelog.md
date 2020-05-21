@@ -20,6 +20,16 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/20/2020 (6:35 PM)
+* v2.34
+* Changes:
+    * Fixed topic switch in opening bug
+
+`Commit: 00f73aa18b651428d5fc03c5af286991db59dbbc`
+
+In progress
+`Commit:` - handles user testing for memory of name
+
 # 5/20/2020 (12:20 PM)
 * v2.33
 * Changes:
