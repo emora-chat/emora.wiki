@@ -30,7 +30,7 @@
 
 `Commit: ae167b65a3f8b26c2eb4efef6131c00120c351d0`
 
-`Commit:` (in progress) - VR_experience added as ab test with original vr
+`Commit: 1d4eef30e8a9b09d11ae8be2943819f3c27805a9` (4:36 PM) - VR_experience added as ab test with original vr
 
 # 5/20/2020 (6:35 PM)
 * v2.34
