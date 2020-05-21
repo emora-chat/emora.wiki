@@ -27,7 +27,6 @@
 
 `Commit: 00f73aa18b651428d5fc03c5af286991db59dbbc`
 
-In progress
 `Commit: 7662539d78d16fb4d982d91f83933e926c8302db (10:40 PM)` - handles user testing for memory of name, fixes missing state error in global nlu
 
 # 5/20/2020 (12:20 PM)
