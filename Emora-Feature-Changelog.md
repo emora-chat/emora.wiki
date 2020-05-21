@@ -20,6 +20,18 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/21/2020 (3:10 PM)
+* v2.35
+* Changes:
+    * Travel update
+    * Pet update
+    * Sports update
+    * News update
+
+`Commit: ae167b65a3f8b26c2eb4efef6131c00120c351d0`
+
+`Commit:` (in progress) - VR_experience added as ab test with original vr
+
 # 5/20/2020 (6:35 PM)
 * v2.34
 * Changes:
