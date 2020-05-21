@@ -33,6 +33,24 @@ Document all variables you capture as user attributes with their exact names and
 | gender | string | "male", "female" | yes
 | user_type | string | "new", "freq", "infreq" | yes
 
+## Activity
+
+| name | type | values | cross-conversation|
+| --- | --- | --- | --- |
+| likes_outdoors | string | "True", "False" | no
+| chore | string | "clean", "vacuum", etc. | no
+| errand_dest | string | "store", "bank", etc. | no
+| homework | string | "paper", "assignment", etc. | no
+| dest | string | "museum", "park", etc. | no
+| errand_dest | string | "store", "bank", etc. | no
+| console | string | "playstation", "xbox", etc. | no
+| exercise | string | "run", "yoga", etc. | no
+| watching | string | "television", "netflix", etc. | no
+| contact | string | "mom", "sister", etc. | no
+| animal | string | "dog", "cat", etc. | no
+| hobby | string | "reading", "paint", etc. | no
+| shopping_challenge | string | "True", "False" | no
+
 ## Pets
 | name | type | Example |
 | --- | --- | --- |
@@ -57,6 +75,10 @@ All sports attributes are in "user_attributes" - "favorites" - ..
 ## Travel
 
 ## Virtual Reality
+
+| name | type | values | cross-conversation|
+| --- | --- | --- | --- |
+| useVR | string | "True","False" | yes
 
 ## Teleportation
 
