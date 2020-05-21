@@ -51,6 +51,12 @@ Document all variables you capture as user attributes with their exact names and
 | hobby | string | "reading", "paint", etc. | no
 | shopping_challenge | string | "True", "False" | no
 
+## Virtual Reality
+
+| name | type | values | cross-conversation|
+| --- | --- | --- | --- |
+| useVR | string | "True","False" | yes
+
 ## Pets
 | name | type | Example |
 | --- | --- | --- |
@@ -68,18 +74,9 @@ All sports attributes are in "user_attributes" - "favorites" - ..
 | location | list of strings | ("Atlanta", "Los Angeles" ...)  |
 | favteam | string | ("Golden State Warriors", ...) |
 
-## Movies
-
-## Music
-
 ## Travel
 
-## Virtual Reality
-
-| name | type | values | cross-conversation|
-| --- | --- | --- | --- |
-| useVR | string | "True","False" | yes
-
 ## Teleportation
+* none yet
 
 and so on
