@@ -20,6 +20,14 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/21/2020 (10:20 PM)
+* v2.36
+* Changes:
+    * Fixed bugs in vr & global nlu
+
+`Commit: 10d2c01a9512e6d16912d7e3d1bfbaf031d31608`
+
+
 # 5/21/2020 (3:10 PM)
 * v2.35
 * Changes:
