@@ -20,6 +20,25 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/22/2020 (In progress)
+* v2.37b
+* Changes:
+    * Student projects added
+        * Stress
+        * Video Games
+        * Music (AB test with external music)
+
+`Commit:`
+
+# 5/22/2020 (2:41 PM)
+* v2.37
+* Changes:
+    * Removed life components that under development
+    * Updated house, worklife, school life components
+    * AB test established for life vs no life
+
+`Commit: 53741bf0499cb75c1cd5d81b8d3361dcca6a2d28`
+
 # 5/21/2020 (10:20 PM)
 * v2.36
 * Changes:
