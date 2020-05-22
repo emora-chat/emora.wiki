@@ -53,6 +53,8 @@ Document all variables you capture as user attributes with their exact names and
 
 ## Life
 
+| name | type | values | cross-conversation|
+| --- | --- | --- | --- |
 | user_likes_home | string | "True" "False" | no
 | has_job | string | "True" "False" | no
 | user_likes_hosting | string | "True "False | no
