@@ -51,6 +51,14 @@ Document all variables you capture as user attributes with their exact names and
 | hobby | string | "reading", "paint", etc. | no
 | shopping_challenge | string | "True", "False" | no
 
+## Life
+
+| user_likes_home | string | "True" "False" | no
+| has_job | string | "True" "False" | no
+| user_likes_hosting | string | "True "False | no
+| home_type | string | house, dorm, apartment, ... | no
+| lives_with | set | {}, {"dad", "brother"} | no
+
 ## Virtual Reality
 
 | name | type | values | cross-conversation|
