@@ -26,6 +26,7 @@
     * Student projects added
         * Video Games (AB test with not being in)
         * Music (AB test with external music)
+    * News promoted
     * virtual world bug fix
     * shortened VR transitions between comps and from activity
 
