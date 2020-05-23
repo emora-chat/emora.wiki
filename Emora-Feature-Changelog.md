@@ -20,8 +20,8 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
-# 5/22/2020 (In progress)
-* v2.37b
+# 5/22/2020 (11:07 PM)
+* v2.37
 * Changes:
     * Student projects added
         * Video Games (AB test with not being in)
@@ -29,7 +29,7 @@
     * virtual world bug fix
     * shortened VR transitions between comps and from activity
 
-`Commit:`
+`Commit: 80d86e0e06a0ea3f04b58e6bb8844a918b57a06d`
 
 # 5/22/2020 (2:41 PM)
 * v2.37
