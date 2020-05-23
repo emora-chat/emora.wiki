@@ -24,9 +24,10 @@
 * v2.37b
 * Changes:
     * Student projects added
-        * Stress
-        * Video Games
+        * Video Games (AB test with not being in)
         * Music (AB test with external music)
+    * virtual world bug fix
+    * shortened VR transitions between comps and from activity
 
 `Commit:`
 
