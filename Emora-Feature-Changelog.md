@@ -26,6 +26,8 @@
     * video games only after activity, on request, and as low priority random suggestion
     * updated life:student and life:worklife added
     * AB Test: opening with life vs opening with activity
+    * Travel Update
+    * Sports Update
 
 `Commit: b11f50eae0c0f17c21e0942fcb22f3bac6422214`
 
