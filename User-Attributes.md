@@ -84,6 +84,13 @@ All sports attributes are in "user_attributes" - "favorites" - ..
 | location | list of strings | ("Atlanta", "Los Angeles" ...)  |
 | favteam | string | ("Golden State Warriors", ...) |
 
+## COVID19
+| name | type | Example |
+| --- | --- | --- |
+| stayhome | boolean | (True, False) |
+| location | string | (georgia, dekalb) |
+
+
 ## Travel
 
 ## Teleportation
