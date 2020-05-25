@@ -20,6 +20,15 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/25/2020 (11:12 AM)
+* v2.38
+* Changes:
+    * video games only after activity, on request, and as low priority random suggestion
+    * updated life:student and life:worklife added
+    * AB Test: opening with life vs opening with activity
+
+`Commit: b11f50eae0c0f17c21e0942fcb22f3bac6422214`
+
 # 5/22/2020 (11:07 PM)
 * v2.37
 * Changes:
