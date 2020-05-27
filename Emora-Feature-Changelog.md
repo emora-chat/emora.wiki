@@ -20,6 +20,14 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/27/2020 (1:52 AM)
+* v2.39
+* Changes:
+    * video games available all conversations by request
+    * Life update
+
+`Commit: 0095271e02501866c7c9bf8d3acf7c2036c0802e`
+
 # 5/25/2020 (11:12 AM)
 * v2.38
 * Changes:
