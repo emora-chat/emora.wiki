@@ -71,6 +71,7 @@ Document all variables you capture as user attributes with their exact names and
 | name | type | Example |
 | --- | --- | --- |
 | name | string | ("Max" .... ) |
+| type | string | ("dog", "cat", "bird" ...) |
 | breed | string | ("husky", ...) |
 | movie | string | ("Bolt" .... ) |
 
