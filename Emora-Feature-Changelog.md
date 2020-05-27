@@ -20,6 +20,15 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/27/2020 (5:00 PM)
+* v2.40
+* Changes:
+    * Life update - added corona opening and kids
+    * Component rearrangement for better transitions
+    * ignore "<animal> racing" in global nlu
+
+`Commit: 5416731f6e586e55f9ee8043fa6b40c733107d81`
+
 # 5/27/2020 (1:52 AM)
 * v2.39
 * Changes:
