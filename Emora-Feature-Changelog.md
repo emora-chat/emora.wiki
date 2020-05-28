@@ -26,6 +26,7 @@
     * Life update - added corona opening and kids
     * Component rearrangement for better transitions
     * ignore "<animal> racing" in global nlu
+    * Sports update
 
 `Commit: 5416731f6e586e55f9ee8043fa6b40c733107d81`
 
