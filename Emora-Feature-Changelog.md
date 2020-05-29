@@ -20,6 +20,18 @@
 | 04-17 to 04-23 | Emora2.22  | 3.61 | 3.58,3.65 | 2461 |
 | 04-23 to 04-27 | Emora2.23  | 3.60 | 3.55,3.64 | 1456 |
 
+# 5/28/2020 (In Progress)
+* v2.40
+* Changes:
+    * Variety of bug fixes in states of activity,sibling
+    * Variety of bug fixes in common nlu (Agree,Disagree)
+    * Added goal stack handling of external components
+    * Pet update
+    * Music/Movies update
+    * Global NLU updates
+
+`Commit: `
+
 # 5/27/2020 (5:00 PM)
 * v2.40
 * Changes:
