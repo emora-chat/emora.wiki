@@ -4,7 +4,7 @@
     * Variety of bug fixes in states of activity,sibling
     * Variety of bug fixes in common nlu (Agree,Disagree)
     * Added goal stack handling of external components
-    * Pet update
+    * Pet/Travel update
     * Music/Movies update
     * Global NLU updates
 
