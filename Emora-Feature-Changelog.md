@@ -9,7 +9,7 @@
 # 5/31/2020
 * v2.40
 * Changes:
-    * AB Test with updated Pets (4:30 PM)
+    * AB Test with updated Pets (animals) (4:30 PM)
     * Updates to life components (4:30 PM)
     * Promoted student to follow rapport-building topic (6:00 PM)
 
