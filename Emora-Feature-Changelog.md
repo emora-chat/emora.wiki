@@ -1,3 +1,10 @@
+# 6/01/2020
+* v2.40
+* Changes:
+    * Updates to life components (animals) and global nlu (favorite x) (10:32 AM)
+
+`Commit: `
+
 # 5/31/2020
 * v2.40
 * Changes:
