@@ -1,10 +1,15 @@
 # 6/01/2020
 * v2.40
 * Changes:
-    * Returning user confirmation added to opening
+    * Returning user confirmation added to opening (10:39 AM)
     * Updates to life components (animals) and global nlu (favorite x) (10:39 AM)
 
     `Commit: f92a9f8d61f89c78f88822f515babb4859db8b9e`
+
+    * Fixed natex in returning user confirmation (12:23 PM)
+    * Added "repeat" handling for stdm components (12:23 PM)
+
+    `Commit: b57d8ddd602fc214bb5f5eddc030fb85d0f9c875`
 
 # 5/31/2020
 * v2.40
