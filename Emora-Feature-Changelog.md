@@ -1,3 +1,14 @@
+# 6/02/2020
+* v2.40
+* Changes:
+    (2:15 AM)
+
+    * Added updated Travel (A/B test)
+    * Added common sense reasoning (CSR) to life components
+    * Added profiling-based transitions between life components based on CSR
+
+    `Commit: 5d2675c1dda86c8515b948248d38a495b38ee54e`
+
 # 6/01/2020
 * v2.40
 * Changes:
