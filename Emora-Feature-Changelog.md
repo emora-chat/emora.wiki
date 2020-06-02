@@ -10,6 +10,10 @@
 
     `Commit: 5d2675c1dda86c8515b948248d38a495b38ee54e`
 
+    (12:20 PM)
+
+    * Fixes to vacations and relationship states
+
 # 6/01/2020
 * v2.40
 * Changes:
