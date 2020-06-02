@@ -14,6 +14,16 @@
 
     * Fixes to vacations and relationship states
 
+    (In Progress)
+
+    * Teleportation update
+    * Sports update
+    * News update, news invocation update
+    * Fallback topic switch on topic request does not enter covered topics
+    * Acknowledge if talked about topic before instead of returning in same conversation
+    * Small hobby component added
+    * If exhaust all topics, use EVI
+
 # 6/01/2020
 * v2.40
 * Changes:
