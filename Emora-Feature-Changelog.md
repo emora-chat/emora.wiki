@@ -1,6 +1,7 @@
 # 6/02/2020
 * v2.40
 * Changes:
+
     (2:15 AM)
 
     * Added updated Travel (A/B test)
