@@ -51,15 +51,6 @@ Document all variables you capture as user attributes with their exact names and
 | hobby | string | "reading", "paint", etc. | no
 | shopping_challenge | string | "True", "False" | no
 
-## Life
-
-| name | type | values | cross-conversation|
-| --- | --- | --- | --- |
-| user_likes_home | string | "True", "False" | no
-| user_likes_hosting | string | "True "False | no
-| home_type | string | house, dorm, apartment, ... | no
-| lives_with | set | {}, {"dad", "brother"} | no
-
 ## Work
 | name | type | Example | Cross Conversation
 | --- | --- | --- | --- |
@@ -98,8 +89,42 @@ Document all variables you capture as user attributes with their exact names and
 ## Relationships
 | name | type | Example | Cross Conversation
 | --- | --- | --- | --- |
-| | string | True, False | Y |
+| partner | string | boyfriend, husband, ... | Y |
+| relationship_status | string | single, married, divorced, ... | Y |
+| partner_name | string | bob, jill, ... | Y |
+| entered_marriage | string | True, False | Y |
 
+## House
+| name | type | Example | Cross Conversation
+| --- | --- | --- | --- |
+| is_adult | string | True, False | Y |
+| introduced_virtual | string | True, False | Y |
+| user_likes_home | string | True, False | Y |
+| far_family | string | sister, mother, ... | Y |
+| user_likes_hosting | string | True, False | Y |
+| lives_alone | string | True, False | Y |
+| home_type | string | apartment, dorm, house, ... | Y |
+| lives_with | string | sister, mother, ... | Y |
+
+## Baby
+| name | type | Example | Cross Conversation
+| --- | --- | --- | --- |
+| entered_kids | string | True, False | Y |
+| has_children | string | True, False | Y |
+| child_age | string | one, eighteen, ... | Y |
+| wants_kids | string | True, False | Y |
+| children | string | son, daughter, ... | Y |
+| expecting_children | string | True, False | Y |
+| baby | string | baby, ... | Y |
+| toddler | string | toddler, ... | Y |
+| teen | string | teenager, ... | Y |
+| teenage_children | string | True, False | Y |
+| adult_children | string | True, False | Y |
+
+## Coronavirus
+| name | type | Example | Cross Conversation
+| --- | --- | --- | --- |
+| okay_in_corona | string | True, False | Y |
 
 ## Vacations (renaming of Travel)
 | name | type | Example | Cross Conversation
@@ -113,8 +138,13 @@ Document all variables you capture as user attributes with their exact names and
 ## Animals (renaming of Pets)
 | name | type | Example |
 | --- | --- | --- |
-| pet_name | string | ("Max" .... ) |
-| pet_type | string | ("dog", "cat", "bird" ...) |
+| pet_name | string | "Max" ....  |
+| pet_type | string | "dog", "cat", "bird" ... |
+| pet_subj | string | he, she, your cat, ... |
+| pet_obj | string | him, her, your dog, ... |
+| hiding_type | string | behind, under, ... |
+| hiding_place | string | bed, couch, ... |
+| taught_trick | string | shake hands, stay, ... |
 
 ## Sports
 All sports attributes are in "user_attributes" - "favorites" - ..
