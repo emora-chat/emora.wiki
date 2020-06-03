@@ -55,25 +55,66 @@ Document all variables you capture as user attributes with their exact names and
 
 | name | type | values | cross-conversation|
 | --- | --- | --- | --- |
-| user_likes_home | string | "True" "False" | no
-| has_job | string | "True" "False" | no
+| user_likes_home | string | "True", "False" | no
 | user_likes_hosting | string | "True "False | no
 | home_type | string | house, dorm, apartment, ... | no
 | lives_with | set | {}, {"dad", "brother"} | no
 
-## Virtual Reality
-
-| name | type | values | cross-conversation|
+## Work
+| name | type | Example | Cross Conversation
 | --- | --- | --- | --- |
-| useVR | string | "True","False" | yes
+| is_employed | string | "True", "False" | Y |
+| is_retired | string | "True", "False" | Y |
+| job | string | nurse, teacher, ... | Y |
+| likes_job | string | "True", "False" | Y |
+| loves_job | string | "True", "False" | Y |
+| job_dept | string | medicine, fast food, human resources, ... | Y |
+| job_loc | string | mcdonalds, target, store, ... | Y |
+| younger_job_wish | string | same as `job` | Y |
 
-## Pets
+## Sibling
+| name | type | Example | Cross Conversation
+| --- | --- | --- | --- |
+| sibling | string | sister, brothers, zero, ... | Y |
+| gets_along_with_sibling | string | True, False | Y |
+| older_child | string | True, False | Y |
+| wants_siblings | string | True, False | Y |
+
+## School
+| name | type | Example | Cross Conversation
+| --- | --- | --- | --- |
+| is_student | string | True, False | Y |
+| is_child | string | True, False | Y |
+| likes_school | string | True, False | Y |
+| favorite_subject | string | True, False | Y |
+| club | string | True, False | Y |
+| thinks_of_clubs | string | dumb, stupid, ... | Y |
+| in_elementary_school | string | True, False | Y |
+| in_middle_school | string | True, False | Y |
+| in_high_school | string | True, False | Y |
+| in_college | string | True, False | Y |
+| graduated | string | True, False | Y |
+
+## Relationships
+| name | type | Example | Cross Conversation
+| --- | --- | --- | --- |
+| | string | True, False | Y |
+
+
+## Vacations (renaming of Travel)
+| name | type | Example | Cross Conversation
+| --- | --- | --- | --- |
+| talked_about_city | string | new york, orlando, ... | Y |
+| food | string | macaron, french dip sandwich, ... | Y |
+| attraction | string | space needle, eiffel tower, ... | Y |
+| movie | string | sleepless in seattle, 50 first dates, ... | Y |
+| user_fav_city | string | michigan, tallahasee, ... | Y |
+
+## Animals (renaming of Pets)
 | name | type | Example |
 | --- | --- | --- |
-| name | string | ("Max" .... ) |
-| type | string | ("dog", "cat", "bird" ...) |
-| breed | string | ("husky", ...) |
-| movie | string | ("Bolt" .... ) |
+| pet_name | string | ("Max" .... ) |
+| pet_type | string | ("dog", "cat", "bird" ...) |
 
 ## Sports
 All sports attributes are in "user_attributes" - "favorites" - ..
@@ -91,10 +132,12 @@ All sports attributes are in "user_attributes" - "favorites" - ..
 | stayhome | boolean | (True, False) |
 | location | string | (georgia, dekalb) |
 
+## Virtual Reality
 
-## Travel
+| name | type | values | cross-conversation|
+| --- | --- | --- | --- |
+| useVR | string | "True","False" | yes
 
 ## Teleportation
-* none yet
 
-and so on
+None
