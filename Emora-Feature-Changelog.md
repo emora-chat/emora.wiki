@@ -28,6 +28,19 @@
 
     `Commit:` 19bbdcaa7bb63f46ab0aca2b632e5d0234acbffb
 
+    (5:25 PM)
+
+     * movies,sports,travel,activity added as repeatable topics for returning users
+
+    `Commit:` dff88205403196b3c8e57ef58a1076531d3b9b01
+
+    (In progress)
+
+     * more global nlu added
+     * user profiling based transitions attached to non-life components
+
+    `Commit:` 
+
 # 6/02/2020
 * v2.40
 * Changes:
