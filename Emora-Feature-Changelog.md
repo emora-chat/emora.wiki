@@ -15,7 +15,7 @@
     * Returning user follow ups added
     * Topics don't repeat, if no new content, across conversations for returning users
 
-3b21957d86ddf4ecdec05c6bbf6d68f76e25b617
+`Commit:` 3b21957d86ddf4ecdec05c6bbf6d68f76e25b617
 
 # 6/02/2020
 * v2.40
