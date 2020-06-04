@@ -1,3 +1,22 @@
+# 6/04/2020
+* v2.40
+* Changes:
+
+    (4:48 AM)
+
+    * Teleportation update
+    * Sports update
+    * News update, news invocation update
+    * Fallback topic switch on topic request does not enter covered topics
+    * Acknowledge if talked about topic before instead of returning in same conversation
+    * Small hobby component added
+    * Reading added
+    * If exhaust all topics, use EVI
+    * Returning user follow ups added
+    * Topics don't repeat, if no new content, across conversations for returning users
+
+3b21957d86ddf4ecdec05c6bbf6d68f76e25b617
+
 # 6/02/2020
 * v2.40
 * Changes:
@@ -13,16 +32,6 @@
     (12:20 PM)
 
     * Fixes to vacations and relationship states
-
-    (In Progress)
-
-    * Teleportation update
-    * Sports update
-    * News update, news invocation update
-    * Fallback topic switch on topic request does not enter covered topics
-    * Acknowledge if talked about topic before instead of returning in same conversation
-    * Small hobby component added
-    * If exhaust all topics, use EVI
 
 # 6/01/2020
 * v2.40
