@@ -15,7 +15,18 @@
     * Returning user follow ups added
     * Topics don't repeat, if no new content, across conversations for returning users
 
-`Commit:` 3b21957d86ddf4ecdec05c6bbf6d68f76e25b617
+    `Commit:` 3b21957d86ddf4ecdec05c6bbf6d68f76e25b617
+
+    (3:49 PM)
+
+     * added final coronavirus, removed out of date one
+     * stop from returning to corona if already talked about
+     * fixed reading
+     * fixed teleportation transition grammar
+     * added default exit out of school if not student and work already covered
+     * promoted hobby after corona opening
+
+    `Commit:` 19bbdcaa7bb63f46ab0aca2b632e5d0234acbffb
 
 # 6/02/2020
 * v2.40
