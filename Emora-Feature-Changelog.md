@@ -34,12 +34,13 @@
 
     `Commit:` dff88205403196b3c8e57ef58a1076531d3b9b01
 
-    (In progress)
+    (2:24 AM)
 
      * more global nlu added
      * user profiling based transitions attached to non-life components
+     * bug fixes
 
-    `Commit:` 
+    `Commit: cb1a7697d4345cac3535009aa5db7e9faff75feb` - Final
 
 # 6/02/2020
 * v2.40
